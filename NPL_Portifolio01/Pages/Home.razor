@@ -7,6 +7,10 @@
 
 <HeroSection />
 
+@if (Site.HasSection("projects"))
+{
+    <ProjectsSection />
+}
 @if (Site.HasSection("about"))
 {
     <AboutSection />
@@ -19,10 +23,6 @@
 {
     <ExperienceSection />
 }
-@if (Site.HasSection("projects"))
-{
-    <ProjectsSection />
-}
 <ContactSection />
 
 @code {
@@ -30,9 +30,11 @@
     {
         get
         {
-            var name = Data.Profile.Name;
-            var role = Data.Profile.Roles.Count > 0 ? T(Data.Profile.Roles[0]) : string.Empty;
-            return string.IsNullOrWhiteSpace(role) ? name : $"{name} — {role}";
+            var profile = Data.Profile;
+            var title = !profile.Title.IsEmpty ? T(profile.Title)
+                : profile.Roles.Count > 0 ? T(profile.Roles[0])
+                : string.Empty;
+            return string.IsNullOrWhiteSpace(title) ? profile.Name : $"{profile.Name} — {title}";
         }
     }
 

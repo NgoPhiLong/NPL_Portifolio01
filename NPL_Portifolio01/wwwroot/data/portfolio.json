@@ -2,23 +2,23 @@
   "profile": {
     "name": "Ngô Phi Long",
     "initials": "NPL",
+    "title": { "en": "BIM & Automation Engineer", "vi": "Kỹ sư BIM & Tự động hóa" },
     "roles": [
-      { "en": "Software Engineer", "vi": "Kỹ sư phần mềm" },
-      { "en": ".NET & Blazor Developer", "vi": "Lập trình viên .NET & Blazor" },
-      { "en": "Full-stack Web Developer", "vi": "Lập trình viên Full-stack" },
-      { "en": "Lifelong Learner", "vi": "Người không ngừng học hỏi" }
+      { "en": "BIM Coordinator", "vi": "Điều phối viên BIM" },
+      { "en": "Revit API Developer", "vi": "Lập trình viên Revit API" },
+      { "en": "Workflow Automation", "vi": "Tự động hóa quy trình" }
     ],
     "tagline": {
-      "en": "I design and build fast, reliable web applications — from clean APIs to polished user interfaces.",
-      "vi": "Tôi thiết kế và xây dựng các ứng dụng web nhanh, ổn định — từ API gọn gàng đến giao diện người dùng tinh tế."
+      "en": "I coordinate building models and build the tools that automate them — Revit add-ins, Dynamo scripts and data workflows that give project teams hours back every week.",
+      "vi": "Tôi điều phối mô hình công trình và xây dựng công cụ để tự động hóa chúng — từ add-in Revit, script Dynamo đến các luồng dữ liệu giúp đội ngũ dự án tiết kiệm hàng giờ mỗi tuần."
     },
-    "availability": { "en": "Open to new opportunities", "vi": "Sẵn sàng cho cơ hội mới" },
-    "avatar": "",
+    "availability": { "en": "Open to BIM & automation projects", "vi": "Sẵn sàng cho dự án BIM & tự động hóa" },
+    "heroImage": "",
     "location": { "en": "Vietnam", "vi": "Việt Nam" },
     "email": "your.email@example.com",
     "phone": "",
     "cv": "",
-    "heroBadges": [ ".NET", "Blazor", "C#", "Azure" ]
+    "heroBadges": [ "Revit API", "Dynamo", "Navisworks", "ISO 19650" ]
   },
 
   "socials": [
@@ -30,159 +30,253 @@
   "about": {
     "paragraphs": [
       {
-        "en": "Hi! I'm Long — a software engineer from Vietnam who loves turning complex problems into simple, elegant software. I enjoy working across the whole stack, from designing APIs and databases to crafting interfaces that feel fast and intuitive.",
-        "vi": "Xin chào! Tôi là Long — một kỹ sư phần mềm đến từ Việt Nam, đam mê biến những bài toán phức tạp thành phần mềm đơn giản và tinh gọn. Tôi thích làm việc trên toàn bộ hệ thống, từ thiết kế API, cơ sở dữ liệu đến xây dựng giao diện nhanh và trực quan."
+        "en": "Hi! I'm Long — a BIM engineer from Vietnam working where design meets code. I coordinate multidisciplinary models, keep project data reliable and make sure what is drawn on screen can actually be built on site.",
+        "vi": "Xin chào! Tôi là Long — kỹ sư BIM đến từ Việt Nam, làm việc ở nơi thiết kế gặp lập trình. Tôi điều phối mô hình đa bộ môn, giữ cho dữ liệu dự án luôn chính xác và đảm bảo những gì thể hiện trên màn hình có thể thi công được ngoài công trường."
       },
       {
-        "en": "My main toolkit is C# and .NET: ASP.NET Core for services, Blazor for rich web UIs and Azure to run everything in the cloud. I care about clean architecture, automated testing and continuous delivery so that teams can ship with confidence.",
-        "vi": "Công cụ chính của tôi là C# và .NET: ASP.NET Core cho dịch vụ backend, Blazor cho giao diện web và Azure để vận hành trên nền tảng đám mây. Tôi chú trọng kiến trúc rõ ràng, kiểm thử tự động và triển khai liên tục để đội ngũ có thể phát hành sản phẩm một cách tự tin."
+        "en": "Whenever a task repeats, I automate it: Revit add-ins in C#, Dynamo graphs and Python scripts, plus small web tools that turn model data into schedules, checks and dashboards. The goal is always the same — fewer clicks, fewer errors and more time for real design work.",
+        "vi": "Khi một công việc lặp lại, tôi tự động hóa nó: add-in Revit viết bằng C#, graph Dynamo và script Python, cùng các công cụ web nhỏ biến dữ liệu mô hình thành bảng thống kê, báo cáo kiểm tra và dashboard. Mục tiêu luôn là một — ít thao tác hơn, ít sai sót hơn và nhiều thời gian hơn cho công việc thiết kế thực sự."
       },
       {
-        "en": "Outside of work you'll find me exploring new technologies, building side projects and sharing what I learn with the community.",
-        "vi": "Ngoài công việc, tôi thường tìm hiểu công nghệ mới, phát triển các dự án cá nhân và chia sẻ những điều mình học được với cộng đồng."
+        "en": "I work to ISO 19650 and each project's BIM Execution Plan, and I enjoy helping colleagues adopt new workflows through templates, standards and hands-on training.",
+        "vi": "Tôi làm việc theo ISO 19650 và Kế hoạch thực hiện BIM (BEP) của từng dự án, đồng thời thích giúp đồng nghiệp làm quen với quy trình mới thông qua template, tiêu chuẩn và các buổi đào tạo thực hành."
       }
     ],
     "facts": [
       { "icon": "map-pin", "label": { "en": "Based in", "vi": "Sống tại" }, "value": { "en": "Vietnam", "vi": "Việt Nam" } },
-      { "icon": "briefcase", "label": { "en": "Experience", "vi": "Kinh nghiệm" }, "value": { "en": "5+ years", "vi": "Hơn 5 năm" } },
-      { "icon": "globe", "label": { "en": "Languages", "vi": "Ngôn ngữ" }, "value": { "en": "Vietnamese, English", "vi": "Tiếng Việt, Tiếng Anh" } },
-      { "icon": "coffee", "label": { "en": "Fuelled by", "vi": "Nguồn năng lượng" }, "value": { "en": "Vietnamese coffee", "vi": "Cà phê sữa đá" } }
+      { "icon": "briefcase", "label": { "en": "Experience", "vi": "Kinh nghiệm" }, "value": { "en": "5+ years in BIM", "vi": "Hơn 5 năm làm BIM" } },
+      { "icon": "layers", "label": { "en": "Disciplines", "vi": "Bộ môn" }, "value": { "en": "Architecture, Structure, MEP", "vi": "Kiến trúc, Kết cấu, MEP" } },
+      { "icon": "globe", "label": { "en": "Languages", "vi": "Ngôn ngữ" }, "value": { "en": "Vietnamese, English", "vi": "Tiếng Việt, Tiếng Anh" } }
     ],
     "stats": [
-      { "value": 5, "suffix": "+", "label": { "en": "Years of experience", "vi": "Năm kinh nghiệm" } },
-      { "value": 20, "suffix": "+", "label": { "en": "Projects delivered", "vi": "Dự án đã hoàn thành" } },
-      { "value": 15, "suffix": "+", "label": { "en": "Technologies mastered", "vi": "Công nghệ thành thạo" } },
-      { "value": 100, "suffix": "%", "label": { "en": "Commitment to quality", "vi": "Tận tâm với chất lượng" } }
+      { "value": 5, "suffix": "+", "label": { "en": "Years in BIM", "vi": "Năm kinh nghiệm BIM" } },
+      { "value": 30, "suffix": "+", "label": { "en": "Projects coordinated", "vi": "Dự án đã điều phối" } },
+      { "value": 40, "suffix": "+", "label": { "en": "Automation tools built", "vi": "Công cụ tự động hóa" } },
+      { "value": 2000, "suffix": "+", "label": { "en": "Hours saved by automation", "vi": "Giờ làm việc được tiết kiệm" } }
     ]
   },
 
   "skillGroups": [
     {
-      "title": "Backend",
-      "icon": "server",
+      "title": { "en": "BIM & Coordination", "vi": "BIM & Điều phối" },
+      "icon": "layers",
       "skills": [
-        { "name": "C# / .NET", "level": 92 },
-        { "name": "ASP.NET Core Web API", "level": 88 },
-        { "name": "Entity Framework Core", "level": 82 },
-        { "name": "SQL Server / PostgreSQL", "level": 78 }
+        { "name": "Autodesk Revit", "level": 92 },
+        { "name": "Navisworks Manage", "level": 88 },
+        { "name": { "en": "Clash detection & BCF", "vi": "Kiểm tra va chạm & BCF" }, "level": 86 },
+        { "name": "ACC / BIM 360", "level": 80 }
       ]
     },
     {
-      "title": "Frontend",
-      "icon": "layout",
+      "title": { "en": "Automation & Code", "vi": "Tự động hóa & Lập trình" },
+      "icon": "cpu",
       "skills": [
-        { "name": "Blazor", "level": 90 },
-        { "name": "HTML & CSS", "level": 85 },
-        { "name": "JavaScript / TypeScript", "level": 76 },
-        { "name": "React", "level": 60 }
+        { "name": "Dynamo", "level": 90 },
+        { "name": "C# / Revit API", "level": 85 },
+        { "name": "Python / pyRevit", "level": 80 },
+        { "name": { "en": ".NET & Blazor web tools", "vi": "Công cụ web .NET & Blazor" }, "level": 72 }
       ]
     },
     {
-      "title": { "en": "Cloud & DevOps", "vi": "Cloud & DevOps" },
-      "icon": "cloud",
+      "title": { "en": "Standards & Data", "vi": "Tiêu chuẩn & Dữ liệu" },
+      "icon": "clipboard",
       "skills": [
-        { "name": "Microsoft Azure", "level": 75 },
-        { "name": "Docker", "level": 70 },
-        { "name": "GitHub Actions" },
-        { "name": "Azure DevOps" },
-        { "name": "CI/CD" },
-        { "name": "Linux" }
+        { "name": "ISO 19650" },
+        { "name": "BEP / EIR" },
+        { "name": "IFC / openBIM" },
+        { "name": "COBie" },
+        { "name": "Power BI" },
+        { "name": "Excel / SQL" }
       ]
     }
   ],
 
-  "toolbox": [ "Git", "Visual Studio", "JetBrains Rider", "VS Code", "Postman", "Swagger / OpenAPI", "xUnit", "Figma", "Jira", "Clean Architecture", "Agile / Scrum" ],
+  "toolbox": [ "AutoCAD", "Civil 3D", "Rhino + Grasshopper", "Solibri", "BIMcollab", "Bluebeam Revu", "Enscape", "Twinmotion", "Power Automate", "Visual Studio", "Git" ],
 
   "experience": [
     {
-      "title": { "en": "Software Engineer", "vi": "Kỹ sư phần mềm" },
+      "title": { "en": "BIM & Automation Engineer", "vi": "Kỹ sư BIM & Tự động hóa" },
       "organization": "Your Company",
       "url": "",
       "period": { "en": "2022 — Present", "vi": "2022 — Hiện tại" },
       "location": { "en": "Ho Chi Minh City", "vi": "TP. Hồ Chí Minh" },
       "description": {
-        "en": "Building and maintaining web applications used by teams across the organisation.",
-        "vi": "Xây dựng và duy trì các ứng dụng web phục vụ nhiều phòng ban trong tổ chức."
+        "en": "Leading BIM coordination on multidisciplinary building projects and developing in-house automation tools.",
+        "vi": "Phụ trách điều phối BIM cho các dự án công trình đa bộ môn và phát triển công cụ tự động hóa nội bộ."
       },
       "highlights": [
         {
-          "en": "Led the migration of a legacy WebForms application to Blazor and ASP.NET Core, cutting page load time by 60%.",
-          "vi": "Dẫn dắt việc chuyển đổi ứng dụng WebForms cũ sang Blazor và ASP.NET Core, giảm 60% thời gian tải trang."
+          "en": "Run weekly clash-detection cycles across architecture, structure and MEP models, resolving 3,000+ issues before construction.",
+          "vi": "Tổ chức kiểm tra va chạm hằng tuần giữa mô hình kiến trúc, kết cấu và MEP, xử lý hơn 3.000 xung đột trước khi thi công."
         },
         {
-          "en": "Designed REST APIs and background services that process thousands of records every day.",
-          "vi": "Thiết kế REST API và các dịch vụ chạy nền xử lý hàng nghìn bản ghi mỗi ngày."
+          "en": "Built a Revit add-in suite in C# for sheets, parameters and model QA, now used by 50+ colleagues.",
+          "vi": "Xây dựng bộ add-in Revit bằng C# cho sheet, tham số và kiểm tra chất lượng mô hình, hiện được hơn 50 đồng nghiệp sử dụng."
         },
         {
-          "en": "Set up CI/CD pipelines with GitHub Actions and Azure, enabling safe daily releases.",
-          "vi": "Thiết lập quy trình CI/CD với GitHub Actions và Azure, giúp phát hành an toàn hằng ngày."
+          "en": "Set up the common data environment, naming conventions and BEP templates in line with ISO 19650.",
+          "vi": "Thiết lập môi trường dữ liệu chung (CDE), quy tắc đặt tên và template BEP theo ISO 19650."
         }
       ],
-      "tags": [ "C#", ".NET", "Blazor", "Azure", "SQL Server" ]
+      "tags": [ "Revit", "Navisworks", "Revit API", "C#", "ISO 19650" ]
     },
     {
-      "title": { "en": ".NET Developer", "vi": "Lập trình viên .NET" },
+      "title": { "en": "BIM Modeller", "vi": "Chuyên viên dựng mô hình BIM" },
       "organization": "Previous Company",
       "period": "2020 — 2022",
       "location": { "en": "Ho Chi Minh City", "vi": "TP. Hồ Chí Minh" },
       "description": {
-        "en": "Developed features for a B2B platform serving customers in Vietnam and abroad.",
-        "vi": "Phát triển tính năng cho nền tảng B2B phục vụ khách hàng trong và ngoài nước."
+        "en": "Produced Revit models and construction drawings for residential and commercial projects.",
+        "vi": "Dựng mô hình Revit và triển khai bản vẽ thi công cho các dự án nhà ở và thương mại."
       },
       "highlights": [
         {
-          "en": "Built a reporting module with dynamic filters and Excel export.",
-          "vi": "Xây dựng module báo cáo với bộ lọc động và xuất file Excel."
+          "en": "Created a library of 300+ parametric Revit families with shared parameters for scheduling.",
+          "vi": "Xây dựng thư viện hơn 300 family Revit tham số, dùng shared parameter để thống kê khối lượng."
         },
         {
-          "en": "Raised automated test coverage from 30% to 75% with unit and integration tests.",
-          "vi": "Nâng độ bao phủ kiểm thử tự động từ 30% lên 75% bằng unit test và integration test."
+          "en": "Wrote Dynamo scripts for room numbering, view creation and quantity take-off, cutting drafting time by around 40%.",
+          "vi": "Viết script Dynamo để đánh số phòng, tạo view và bóc tách khối lượng, giảm khoảng 40% thời gian triển khai bản vẽ."
         }
       ],
-      "tags": [ "ASP.NET Core", "EF Core", "React", "Docker" ]
+      "tags": [ "Revit", "Dynamo", "AutoCAD", "Families" ]
     },
     {
-      "title": { "en": "Software Engineering Intern", "vi": "Thực tập sinh kỹ sư phần mềm" },
-      "organization": "Tech Startup",
+      "title": { "en": "Design Intern", "vi": "Thực tập sinh thiết kế" },
+      "organization": { "en": "Design Studio", "vi": "Văn phòng thiết kế" },
       "period": "2019 — 2020",
       "location": { "en": "Ho Chi Minh City", "vi": "TP. Hồ Chí Minh" },
       "description": {
-        "en": "Joined an agile team to build internal tools and learn production-grade engineering practices.",
-        "vi": "Tham gia nhóm phát triển theo mô hình Agile để xây dựng công cụ nội bộ và học hỏi quy trình kỹ thuật chuyên nghiệp."
+        "en": "Supported the design team with 2D drafting and early Revit modelling while learning BIM workflows.",
+        "vi": "Hỗ trợ đội ngũ thiết kế triển khai bản vẽ 2D và dựng mô hình Revit giai đoạn đầu, đồng thời làm quen với quy trình BIM."
       },
-      "tags": [ "C#", "JavaScript", "Git" ]
+      "tags": [ "AutoCAD", "Revit", "SketchUp" ]
     }
   ],
 
   "education": [
     {
-      "title": { "en": "Bachelor of Information Technology", "vi": "Cử nhân Công nghệ Thông tin" },
+      "title": { "en": "Bachelor of Civil Engineering", "vi": "Kỹ sư Xây dựng Dân dụng & Công nghiệp" },
       "organization": { "en": "Your University", "vi": "Trường Đại học của bạn" },
-      "period": "2016 — 2020",
+      "period": "2015 — 2020",
       "description": {
-        "en": "Focused on software engineering, databases and distributed systems.",
-        "vi": "Chuyên sâu về kỹ thuật phần mềm, cơ sở dữ liệu và hệ thống phân tán."
+        "en": "Focused on building structures, construction technology and digital design.",
+        "vi": "Chuyên sâu về kết cấu công trình, công nghệ thi công và thiết kế số."
       },
       "highlights": [
         {
-          "en": "Capstone project: a real-time attendance system using face recognition.",
-          "vi": "Đồ án tốt nghiệp: hệ thống điểm danh thời gian thực bằng nhận diện khuôn mặt."
+          "en": "Thesis: automating structural drawing production with Revit and Dynamo.",
+          "vi": "Đồ án tốt nghiệp: tự động hóa triển khai bản vẽ kết cấu bằng Revit và Dynamo."
         }
       ]
     },
     {
-      "title": "Microsoft Certified: Azure Developer Associate",
-      "organization": "Microsoft",
-      "url": "https://learn.microsoft.com/credentials/",
+      "title": "Autodesk Certified Professional: Revit for Architectural Design",
+      "organization": "Autodesk",
+      "url": "https://www.autodesk.com/certification",
       "period": "2023",
       "description": {
-        "en": "Validated skills in designing, building and maintaining cloud applications on Azure.",
-        "vi": "Chứng nhận kỹ năng thiết kế, xây dựng và vận hành ứng dụng đám mây trên Azure."
+        "en": "Validated advanced skills in Revit modelling, documentation and project setup.",
+        "vi": "Chứng nhận kỹ năng nâng cao về dựng mô hình, triển khai hồ sơ và thiết lập dự án trên Revit."
       }
     }
   ],
 
   "projects": [
+    {
+      "id": "hospital-coordination",
+      "title": { "en": "Hospital MEP Coordination", "vi": "Điều phối MEP bệnh viện" },
+      "category": { "en": "BIM coordination", "vi": "Điều phối BIM" },
+      "summary": {
+        "en": "Federated models and weekly clash detection for a 12-storey hospital with dense MEP services.",
+        "vi": "Hợp nhất mô hình và kiểm tra va chạm hằng tuần cho bệnh viện 12 tầng với hệ thống MEP dày đặc."
+      },
+      "description": {
+        "en": "Coordinated architecture, structure and MEP models in a shared common data environment. Navisworks clash results were grouped by zone, assigned to each discipline and tracked as BCF issues until they were closed — long before anything reached site.",
+        "vi": "Điều phối mô hình kiến trúc, kết cấu và MEP trên môi trường dữ liệu chung (CDE). Kết quả kiểm tra va chạm từ Navisworks được nhóm theo khu vực, giao cho từng bộ môn và theo dõi dưới dạng BCF cho đến khi xử lý xong — trước khi bất kỳ hạng mục nào ra công trường."
+      },
+      "highlights": [
+        { "en": "3,000+ clashes resolved before construction", "vi": "Xử lý hơn 3.000 xung đột trước khi thi công" },
+        { "en": "Reusable clash rules and grouping templates", "vi": "Bộ quy tắc và template nhóm va chạm có thể tái sử dụng" },
+        { "en": "Coordination reports generated automatically every week", "vi": "Báo cáo điều phối được tạo tự động mỗi tuần" }
+      ],
+      "tags": [ "Navisworks", "Revit", "BCF", "ACC" ],
+      "icon": "crosshair",
+      "year": "2025",
+      "featured": true
+    },
+    {
+      "id": "revit-toolkit",
+      "title": { "en": "Revit Productivity Toolkit", "vi": "Bộ công cụ năng suất cho Revit" },
+      "category": { "en": "Automation", "vi": "Tự động hóa" },
+      "summary": {
+        "en": "A C# add-in suite that automates sheets, views, parameters and model health checks in Revit.",
+        "vi": "Bộ add-in C# tự động hóa sheet, view, tham số và kiểm tra sức khỏe mô hình trong Revit."
+      },
+      "description": {
+        "en": "A ribbon of small, focused tools built on the Revit API. Each one replaces a repetitive manual task, from batch-creating sheets to auditing parameters against the project standard.",
+        "vi": "Một thanh ribbon gồm nhiều công cụ nhỏ, chuyên biệt, xây dựng trên Revit API. Mỗi công cụ thay thế một thao tác thủ công lặp lại, từ tạo sheet hàng loạt đến kiểm tra tham số theo tiêu chuẩn dự án."
+      },
+      "highlights": [
+        { "en": "Batch sheet and view creation from Excel", "vi": "Tạo sheet và view hàng loạt từ Excel" },
+        { "en": "Model health panel: warnings, links and file size at a glance", "vi": "Bảng sức khỏe mô hình: cảnh báo, liên kết và dung lượng file trong một màn hình" },
+        { "en": "Saves around 6 hours per project every week", "vi": "Tiết kiệm khoảng 6 giờ mỗi tuần cho mỗi dự án" }
+      ],
+      "tags": [ "C#", "Revit API", "WPF", "Excel" ],
+      "icon": "sliders",
+      "year": "2025",
+      "repoUrl": "https://github.com/NgoPhiLong",
+      "featured": true
+    },
+    {
+      "id": "dynamo-library",
+      "title": { "en": "Dynamo Script Library", "vi": "Thư viện script Dynamo" },
+      "category": { "en": "Automation", "vi": "Tự động hóa" },
+      "summary": {
+        "en": "Reusable Dynamo graphs for room data, numbering, quantities and drawing production.",
+        "vi": "Các graph Dynamo tái sử dụng cho dữ liệu phòng, đánh số, bóc khối lượng và triển khai bản vẽ."
+      },
+      "highlights": [
+        { "en": "Packaged for Dynamo Player so anyone on the team can run them", "vi": "Đóng gói cho Dynamo Player để mọi người trong nhóm đều có thể chạy" },
+        { "en": "Custom Python nodes for complex geometry and data", "vi": "Node Python tùy biến xử lý hình học và dữ liệu phức tạp" }
+      ],
+      "tags": [ "Dynamo", "Python", "Revit" ],
+      "icon": "git-branch",
+      "year": "2024",
+      "repoUrl": "https://github.com/NgoPhiLong"
+    },
+    {
+      "id": "model-checker",
+      "title": { "en": "Model QA Checker", "vi": "Công cụ kiểm tra mô hình" },
+      "category": { "en": "Automation", "vi": "Tự động hóa" },
+      "summary": {
+        "en": "Rule-based checks that flag naming, parameter and LOD issues before every model is issued.",
+        "vi": "Kiểm tra theo bộ quy tắc, phát hiện lỗi đặt tên, tham số và mức độ phát triển (LOD) trước mỗi lần phát hành mô hình."
+      },
+      "highlights": [
+        { "en": "Rules configured per project from the BIM Execution Plan", "vi": "Bộ quy tắc được cấu hình theo từng dự án dựa trên BEP" },
+        { "en": "One-click HTML report for the design team", "vi": "Xuất báo cáo HTML chỉ với một cú nhấp cho đội thiết kế" }
+      ],
+      "tags": [ "pyRevit", "Python", "ISO 19650" ],
+      "icon": "shield",
+      "year": "2024"
+    },
+    {
+      "id": "bim-dashboard",
+      "title": { "en": "BIM Data Dashboard", "vi": "Dashboard dữ liệu BIM" },
+      "category": { "en": "Data", "vi": "Dữ liệu" },
+      "summary": {
+        "en": "Model data published to Power BI to track progress, quantities and open issues across projects.",
+        "vi": "Dữ liệu mô hình được đưa lên Power BI để theo dõi tiến độ, khối lượng và các vấn đề tồn đọng trên nhiều dự án."
+      },
+      "highlights": [
+        { "en": "Nightly automated export from Revit models", "vi": "Tự động xuất dữ liệu từ mô hình Revit mỗi đêm" },
+        { "en": "One shared view for managers, coordinators and clients", "vi": "Một góc nhìn chung cho quản lý, điều phối viên và chủ đầu tư" }
+      ],
+      "tags": [ "Power BI", "Revit API", "SQL", "Excel" ],
+      "icon": "pie-chart",
+      "year": "2023"
+    },
     {
       "id": "portfolio",
       "title": { "en": "Personal Portfolio", "vi": "Portfolio cá nhân" },
@@ -192,8 +286,8 @@
         "vi": "Chính trang web này — portfolio song ngữ, quản lý nội dung bằng JSON, xây dựng bằng Blazor WebAssembly và chạy trên GitHub Pages."
       },
       "description": {
-        "en": "A fast single-page portfolio with dark and light themes, English and Vietnamese content, scroll animations and an automated deployment pipeline. All content lives in one JSON file, so it can be updated without touching any code.",
-        "vi": "Portfolio dạng single-page với giao diện sáng/tối, nội dung tiếng Anh và tiếng Việt, hiệu ứng khi cuộn trang và quy trình triển khai tự động. Toàn bộ nội dung nằm trong một file JSON nên có thể cập nhật mà không cần sửa code."
+        "en": "A fast single-page portfolio with dark and light themes, English and Vietnamese content, an animated blueprint hero and an automated deployment pipeline. All content lives in one JSON file, so it can be updated without touching any code.",
+        "vi": "Portfolio dạng single-page với giao diện sáng/tối, nội dung tiếng Anh và tiếng Việt, phần mở đầu với bản vẽ blueprint động và quy trình triển khai tự động. Toàn bộ nội dung nằm trong một file JSON nên có thể cập nhật mà không cần sửa code."
       },
       "highlights": [
         { "en": "Instant English / Vietnamese switching", "vi": "Chuyển đổi tiếng Anh / tiếng Việt tức thì" },
@@ -204,95 +298,7 @@
       "icon": "layout",
       "year": "2026",
       "repoUrl": "https://github.com/NgoPhiLong/NPL_Portifolio01",
-      "demoUrl": "https://ngophilong.github.io/NPL_Portifolio01/",
-      "featured": true
-    },
-    {
-      "id": "taskflow",
-      "title": "TaskFlow",
-      "category": "Web",
-      "summary": {
-        "en": "A real-time Kanban board for small teams with live updates and role-based access.",
-        "vi": "Bảng Kanban thời gian thực cho nhóm nhỏ, cập nhật trực tiếp và phân quyền theo vai trò."
-      },
-      "description": {
-        "en": "TaskFlow helps small teams plan sprints, track work and collaborate in real time. Changes made by one member appear instantly for everyone else on the board.",
-        "vi": "TaskFlow giúp các nhóm nhỏ lên kế hoạch sprint, theo dõi công việc và cộng tác theo thời gian thực. Thay đổi của một thành viên được cập nhật ngay lập tức cho cả nhóm."
-      },
-      "highlights": [
-        { "en": "Live collaboration powered by SignalR", "vi": "Cộng tác trực tiếp nhờ SignalR" },
-        { "en": "Drag-and-drop boards with full activity history", "vi": "Kéo thả công việc và lưu toàn bộ lịch sử hoạt động" },
-        { "en": "Authentication and roles with ASP.NET Core Identity", "vi": "Xác thực và phân quyền với ASP.NET Core Identity" }
-      ],
-      "tags": [ ".NET", "Blazor Server", "SignalR", "SQL Server", "Identity" ],
-      "icon": "layers",
-      "year": "2025",
-      "repoUrl": "https://github.com/NgoPhiLong",
-      "featured": true
-    },
-    {
-      "id": "shopcore-api",
-      "title": "ShopCore API",
-      "category": "Backend",
-      "summary": {
-        "en": "A clean-architecture e-commerce API with caching, payments and thorough test coverage.",
-        "vi": "API thương mại điện tử theo Clean Architecture, có caching, thanh toán và kiểm thử đầy đủ."
-      },
-      "description": {
-        "en": "A reference backend for online stores: catalogue, carts, orders and payments, organised with Clean Architecture and CQRS.",
-        "vi": "Backend mẫu cho cửa hàng trực tuyến: danh mục sản phẩm, giỏ hàng, đơn hàng và thanh toán, tổ chức theo Clean Architecture và CQRS."
-      },
-      "highlights": [
-        { "en": "Response caching with Redis", "vi": "Tăng tốc phản hồi với Redis cache" },
-        { "en": "OpenAPI documentation and versioned endpoints", "vi": "Tài liệu OpenAPI và phiên bản hóa endpoint" },
-        { "en": "Containerised with Docker Compose", "vi": "Đóng gói bằng Docker Compose" }
-      ],
-      "tags": [ "ASP.NET Core", "EF Core", "PostgreSQL", "Redis", "Docker" ],
-      "icon": "server",
-      "year": "2024",
-      "repoUrl": "https://github.com/NgoPhiLong"
-    },
-    {
-      "id": "insight-dashboard",
-      "title": "Insight Dashboard",
-      "category": { "en": "Data", "vi": "Dữ liệu" },
-      "summary": {
-        "en": "An interactive dashboard that turns raw operational data into clear charts and KPIs.",
-        "vi": "Dashboard tương tác biến dữ liệu vận hành thô thành biểu đồ và chỉ số KPI trực quan."
-      },
-      "highlights": [
-        { "en": "Serverless data ingestion with Azure Functions", "vi": "Thu thập dữ liệu serverless với Azure Functions" },
-        { "en": "Filterable charts and exportable reports", "vi": "Biểu đồ có bộ lọc và báo cáo có thể xuất file" }
-      ],
-      "tags": [ "Blazor", "Azure Functions", "Cosmos DB", "Chart.js" ],
-      "icon": "bar-chart",
-      "year": "2024"
-    },
-    {
-      "id": "pocket-expense",
-      "title": "Pocket Expense",
-      "category": { "en": "Mobile", "vi": "Di động" },
-      "summary": {
-        "en": "A cross-platform expense tracker with offline storage and monthly insights.",
-        "vi": "Ứng dụng quản lý chi tiêu đa nền tảng, lưu trữ offline và thống kê theo tháng."
-      },
-      "tags": [ ".NET MAUI", "SQLite", "MVVM" ],
-      "icon": "smartphone",
-      "year": "2023",
-      "repoUrl": "https://github.com/NgoPhiLong"
-    },
-    {
-      "id": "devkit-cli",
-      "title": "devkit CLI",
-      "category": { "en": "Tools", "vi": "Công cụ" },
-      "summary": {
-        "en": "A command-line tool that automates repetitive project setup and code generation.",
-        "vi": "Công cụ dòng lệnh tự động hóa việc khởi tạo dự án và sinh mã lặp đi lặp lại."
-      },
-      "tags": [ "C#", "System.CommandLine", "NuGet" ],
-      "icon": "terminal",
-      "year": "2023",
-      "repoUrl": "https://github.com/NgoPhiLong"
+      "demoUrl": "https://ngophilong.github.io/NPL_Portifolio01/"
     }
   ],
 

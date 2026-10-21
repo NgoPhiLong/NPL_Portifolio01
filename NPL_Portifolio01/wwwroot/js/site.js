@@ -5,7 +5,7 @@
     const root = document.documentElement;
     const THEME_KEY = 'npl-theme';
     const LANGUAGE_KEY = 'npl-lang';
-    const THEME_COLORS = { dark: '#070a13', light: '#f6f7fb' };
+    const THEME_COLORS = { dark: '#0a0f1a', light: '#eff3fb' };
 
     const storage = {
         set(key, value) {
@@ -118,8 +118,7 @@
         getPreferences() {
             return {
                 language: root.lang === 'vi' ? 'vi' : 'en',
-                theme: root.dataset.theme === 'light' ? 'light' : 'dark',
-                reducedMotion: reducedMotion()
+                theme: root.dataset.theme === 'light' ? 'light' : 'dark'
             };
         },
 

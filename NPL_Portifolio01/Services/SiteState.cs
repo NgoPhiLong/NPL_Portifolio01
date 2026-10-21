@@ -13,7 +13,6 @@ public sealed class SiteState(HttpClient http, IJSRuntime js)
 
     public string Language { get; private set; } = Languages[0];
     public string Theme { get; private set; } = "dark";
-    public bool ReducedMotion { get; private set; }
     public PortfolioData Data { get; private set; } = new();
     public string? LoadError { get; private set; }
     public string? ActiveSection { get; private set; }
@@ -32,7 +31,6 @@ public sealed class SiteState(HttpClient http, IJSRuntime js)
             var preferences = await js.InvokeAsync<ClientPreferences>("npl.getPreferences");
             Language = Languages.Contains(preferences.Language) ? preferences.Language : Languages[0];
             Theme = preferences.Theme == "light" ? "light" : "dark";
-            ReducedMotion = preferences.ReducedMotion;
         }
         catch (JSException)
         {
@@ -109,13 +107,14 @@ public sealed class SiteState(HttpClient http, IJSRuntime js)
         ActiveSectionChanged?.Invoke();
     }
 
+    // Section order on the page and in the navigation: the work comes first.
     private static List<string> BuildNavSections(PortfolioData data)
     {
         var sections = new List<string>();
+        if (data.Projects.Count > 0) sections.Add("projects");
         if (data.About.Paragraphs.Count > 0 || data.About.Facts.Count > 0 || data.About.Stats.Count > 0) sections.Add("about");
         if (data.SkillGroups.Count > 0 || data.Toolbox.Count > 0) sections.Add("skills");
         if (data.Experience.Count > 0 || data.Education.Count > 0) sections.Add("experience");
-        if (data.Projects.Count > 0) sections.Add("projects");
         sections.Add("contact");
         return sections;
     }
@@ -124,6 +123,5 @@ public sealed class SiteState(HttpClient http, IJSRuntime js)
     {
         public string Language { get; set; } = "en";
         public string Theme { get; set; } = "dark";
-        public bool ReducedMotion { get; set; }
     }
 }

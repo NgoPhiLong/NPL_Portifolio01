@@ -18,7 +18,7 @@
                         <span class="icon-badge" aria-hidden="true"><Icon Name="mail" Size="20" /></span>
                         <div class="contact-item-body">
                             <span class="contact-label">@L("contact.email")</span>
-                            <a class="contact-value" href="mailto:@Profile.Email">@Profile.Email</a>
+                            <a class="contact-value" href="mailto:@Profile.Email">@EmailParts.Local<wbr />@EmailParts.Domain</a>
                         </div>
                         <button type="button" class="icon-btn small @(copied ? "is-success" : null)" @onclick="CopyEmailAsync"
                                 aria-label="@L("contact.copy")" title="@(copied ? L("contact.copied") : L("contact.copy"))">
@@ -103,6 +103,17 @@
     private bool UsesFormspree => !string.IsNullOrWhiteSpace(Contact.FormspreeId);
     private string PhoneHref => "tel:" + new string((Profile.Phone ?? string.Empty).Where(c => char.IsDigit(c) || c == '+').ToArray());
     private string? StatusClass => statusKey is null ? null : statusIsError ? "is-error" : "is-success";
+
+    // Lets a long address wrap before the "@" instead of in the middle of a word.
+    private (string Local, string Domain) EmailParts
+    {
+        get
+        {
+            var value = Profile.Email ?? string.Empty;
+            var at = value.IndexOf('@');
+            return at > 0 ? (value[..at], value[at..]) : (value, string.Empty);
+        }
+    }
 
     private async Task CopyEmailAsync()
     {

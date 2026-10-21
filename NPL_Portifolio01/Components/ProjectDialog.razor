@@ -2,7 +2,7 @@
 @implements IDisposable
 @inject IJSRuntime JS
 
-<dialog class="project-dialog" @ref="dialog" aria-labelledby="project-dialog-title" style="--hue: @Hue">
+<dialog class="project-dialog" @ref="dialog" aria-labelledby="project-dialog-title">
     @if (Project is not null)
     {
         <div class="dialog-cover">
@@ -78,7 +78,6 @@
 
 @code {
     [Parameter] public Project? Project { get; set; }
-    [Parameter] public int Hue { get; set; }
     [Parameter] public EventCallback OnClose { get; set; }
 
     private ElementReference dialog;

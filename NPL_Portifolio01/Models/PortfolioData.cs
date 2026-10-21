@@ -21,14 +21,21 @@ public sealed class Profile
 {
     public string Name { get; set; } = string.Empty;
     public string Initials { get; set; } = string.Empty;
+
+    /// <summary>Short professional title shown above the name in the hero, e.g. "BIM &amp; Automation Specialist".</summary>
+    public LocalizedText Title { get; set; } = LocalizedText.Empty;
     public List<LocalizedText> Roles { get; set; } = [];
     public LocalizedText Tagline { get; set; } = LocalizedText.Empty;
     public LocalizedText Availability { get; set; } = LocalizedText.Empty;
-    public string? Avatar { get; set; }
+
+    /// <summary>Optional full-width background photo for the hero. When empty the blueprint illustration is shown.</summary>
+    public string? HeroImage { get; set; }
     public LocalizedText Location { get; set; } = LocalizedText.Empty;
     public string? Email { get; set; }
     public string? Phone { get; set; }
     public LocalizedText Cv { get; set; } = LocalizedText.Empty;
+
+    /// <summary>Tool names written as annotation tags on the blueprint illustration (up to 4).</summary>
     public List<string> HeroBadges { get; set; } = [];
 }
 
@@ -69,7 +76,7 @@ public sealed class SkillGroup
 
 public sealed class Skill
 {
-    public string Name { get; set; } = string.Empty;
+    public LocalizedText Name { get; set; } = LocalizedText.Empty;
 
     /// <summary>0–100. Leave empty to show the skill as a simple tag.</summary>
     public int? Level { get; set; }

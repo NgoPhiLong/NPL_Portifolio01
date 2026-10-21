@@ -24,21 +24,19 @@
         }
 
         <div class="project-grid">
-            @foreach (var (project, index, position) in VisibleProjects)
+            @foreach (var (project, position) in VisibleProjects)
             {
-                <ProjectCard @key="project" Project="project" Hue="ProjectCard.HueFor(index)" DelayMs="Math.Min(position, 5) * 80"
-                             OnOpen="Open" />
+                <ProjectCard @key="project" Project="project" DelayMs="Math.Min(position, 5) * 80" OnOpen="Open" />
             }
         </div>
     </div>
 
-    <ProjectDialog Project="selected" Hue="selectedHue" OnClose="() => selected = null" />
+    <ProjectDialog Project="selected" OnClose="() => selected = null" />
 </section>
 
 @code {
     private string? filter;
     private Project? selected;
-    private int selectedHue;
 
     private static string CategoryKey(LocalizedText category) => category.Get(LocalizedText.FallbackLanguage).Trim();
 
@@ -48,14 +46,9 @@
         .DistinctBy(c => c.Key, StringComparer.OrdinalIgnoreCase)
         .ToList();
 
-    private IEnumerable<(Project Project, int Index, int Position)> VisibleProjects => Data.Projects
-        .Select((project, index) => (project, index))
-        .Where(p => filter is null || string.Equals(CategoryKey(p.project.Category), filter, StringComparison.OrdinalIgnoreCase))
-        .Select((p, position) => (p.project, p.index, position));
+    private IEnumerable<(Project Project, int Position)> VisibleProjects => Data.Projects
+        .Where(p => filter is null || string.Equals(CategoryKey(p.Category), filter, StringComparison.OrdinalIgnoreCase))
+        .Select((project, position) => (project, position));
 
-    private void Open(Project project)
-    {
-        selectedHue = ProjectCard.HueFor(Data.Projects.IndexOf(project));
-        selected = project;
-    }
+    private void Open(Project project) => selected = project;
 }

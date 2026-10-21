@@ -1,6 +1,6 @@
 @inherits SiteComponentBase
 
-<article class="project-card reveal" style="--delay: @(DelayMs)ms; --hue: @Hue">
+<article class="project-card reveal" style="--delay: @(DelayMs)ms">
     <div class="project-cover" aria-hidden="true">
         @if (!string.IsNullOrWhiteSpace(Project.Image))
         {
@@ -73,13 +73,8 @@
 
 @code {
     private const int MaxTags = 4;
-    private static readonly int[] Hues = [258, 190, 325, 152, 28, 215, 285, 170];
 
     [Parameter, EditorRequired] public Project Project { get; set; } = default!;
-    [Parameter] public int Hue { get; set; } = Hues[0];
     [Parameter] public int DelayMs { get; set; }
     [Parameter] public EventCallback<Project> OnOpen { get; set; }
-
-    /// <summary>Accent hue used for the generated cover of the project at <paramref name="index"/>.</summary>
-    public static int HueFor(int index) => Hues[Math.Abs(index) % Hues.Length];
 }

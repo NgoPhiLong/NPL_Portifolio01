@@ -1,0 +1,153 @@
+@using System.Globalization
+@using System.Text
+
+@* Decorative isometric "exploded" building: floor plates, level markers and tool names as annotation tags. *@
+<div class="hero-art" aria-hidden="true">
+    <svg class="bp" viewBox="0 0 @F(ViewWidth) @F(ViewHeight)" focusable="false">
+        @for (var level = 0; level < Levels; level++)
+        {
+            var z = Z(level);
+            <g class="bp-plate" style="--i: @level">
+                <polygon class="bp-side bp-side-x" points="@FaceX(W, 0, D, z - Thick, z)" />
+                <polygon class="bp-side bp-side-y" points="@FaceY(0, W, D, z - Thick, z)" />
+                <polygon class="bp-top" points="@Quad(z, 0, 0, W, D)" />
+                <path class="bp-grid" d="@GridPath(z)" />
+                <polygon class="bp-core" points="@Quad(z, 4, 2.5, 6, 4.5)" />
+                <polygon class="bp-scan" points="@Quad(z, 0, 0, W, D)" />
+                @if (level == Levels - 1)
+                {
+                    <path class="bp-route" d="@RoutePath(z)" />
+                    <g class="bp-box">
+                        <polygon class="bp-side bp-side-x" points="@FaceX(8.8, 1.2, 3.2, z, z + .9)" />
+                        <polygon class="bp-side bp-side-y" points="@FaceY(6.4, 8.8, 3.2, z, z + .9)" />
+                        <polygon class="bp-top" points="@Quad(z + .9, 6.4, 1.2, 8.8, 3.2)" />
+                    </g>
+                    <g class="bp-pin">
+                        <ellipse class="bp-pin-ring" cx="@F(Pin(z).X)" cy="@F(Pin(z).Y)" rx="13" ry="7.5" />
+                        <path class="bp-pin-stem" d="M@(F(Pin(z).X)) @(F(Pin(z).Y))v-19" />
+                        <circle class="bp-pin-head" cx="@F(Pin(z).X)" cy="@F(Pin(z).Y - 23)" r="5" />
+                    </g>
+                }
+            </g>
+            @if (level < Levels - 1)
+            {
+                <path class="bp-guide" d="@GuidePath(level)" style="--i: @level" />
+            }
+        }
+
+        @for (var level = 0; level < Levels; level++)
+        {
+            var corner = P(W, 0, Z(level));
+            <g class="bp-level" style="--i: @level">
+                <path class="bp-level-tick" d="M@(F(corner.X + 10)) @(F(corner.Y))h16" />
+                <text x="@F(corner.X + 32)" y="@F(corner.Y + 4)"><tspan class="bp-level-name">@LevelName(level)</tspan><tspan dx="8">@Elevation(level)</tspan></text>
+            </g>
+        }
+
+        @for (var k = 0; k < Math.Min(Tags.Count, MaxTags); k++)
+        {
+            var label = Shorten(Tags[k]);
+            var anchor = P(1.4, D, Z(Levels - 1 - k));
+            var right = P(0, D, 0).X - 24;
+            var y = anchor.Y - 22;
+            var width = label.Length * 7.8 + 34;
+            <g class="bp-tag" style="--k: @k">
+                <path class="bp-leader" d="M@(F(anchor.X)) @(F(anchor.Y))L@(F(right + 14)) @(F(y))H@(F(right))" />
+                <circle class="bp-anchor" cx="@F(anchor.X)" cy="@F(anchor.Y)" r="3" />
+                <rect x="@F(right - width)" y="@F(y - 13)" width="@F(width)" height="26" rx="6" />
+                <circle class="bp-tag-dot" cx="@F(right - width + 13)" cy="@F(y)" r="3.5" />
+                <text x="@F(right - width + 24)" y="@F(y + 4.5)">@label</text>
+            </g>
+        }
+    </svg>
+</div>
+
+@code {
+    private const int Levels = 5;
+    private const int MaxTags = 4;
+    private const int MaxTagLength = 14;
+
+    // Isometric projection: S px per module, origin (Ox, Oy) is the back corner of the ground slab.
+    private const double S = 24;
+    private const double Ox = 318;
+    private const double Oy = 290;
+    private const double ViewWidth = 650;
+    private const double ViewHeight = 530;
+
+    // Floor plate size, slab thickness and the "exploded" distance between slabs, in modules.
+    private const double W = 10;
+    private const double D = 7;
+    private const double Thick = .35;
+    private const double Gap = 2.6;
+    private const double FloorHeight = 4.2;
+
+    private static readonly double Cos30 = Math.Sqrt(3) / 2;
+
+    [Parameter] public IReadOnlyList<string> Tags { get; set; } = [];
+
+    private readonly record struct Pt(double X, double Y);
+
+    private static Pt P(double x, double y, double z) =>
+        new(Ox + S * Cos30 * (x - y), Oy + S * .5 * (x + y) - S * z);
+
+    private static double Z(int level) => level * Gap;
+
+    private static string F(double value) => value.ToString("0.##", CultureInfo.InvariantCulture);
+
+    private static string Points(params Pt[] points) => string.Join(' ', points.Select(p => $"{F(p.X)},{F(p.Y)}"));
+
+    private static string Quad(double z, double x0, double y0, double x1, double y1) =>
+        Points(P(x0, y0, z), P(x1, y0, z), P(x1, y1, z), P(x0, y1, z));
+
+    // The two side faces facing the viewer: the plane x = x1 and the plane y = y1.
+    private static string FaceX(double x1, double y0, double y1, double bottom, double top) =>
+        Points(P(x1, y0, top), P(x1, y1, top), P(x1, y1, bottom), P(x1, y0, bottom));
+
+    private static string FaceY(double x0, double x1, double y1, double bottom, double top) =>
+        Points(P(x0, y1, top), P(x1, y1, top), P(x1, y1, bottom), P(x0, y1, bottom));
+
+    private static string Line(Pt a, Pt b) => $"M{F(a.X)} {F(a.Y)}L{F(b.X)} {F(b.Y)}";
+
+    private static string GridPath(double z)
+    {
+        var path = new StringBuilder();
+        foreach (var x in new[] { 2.5, 5, 7.5 })
+        {
+            path.Append(Line(P(x, 0, z), P(x, D, z)));
+        }
+        path.Append(Line(P(0, D / 2, z), P(W, D / 2, z)));
+        return path.ToString();
+    }
+
+    // Dashed construction lines joining the visible corners of a slab to the slab above.
+    private static string GuidePath(int level)
+    {
+        var path = new StringBuilder();
+        foreach (var (x, y) in new[] { (W, 0d), (W, D), (0d, D) })
+        {
+            path.Append(Line(P(x, y, Z(level)), P(x, y, Z(level + 1) - Thick)));
+        }
+        return path.ToString();
+    }
+
+    // A duct run on the roof slab leading to the plant room, with an issue pin where it crosses grid line B.
+    private static string RoutePath(double z)
+    {
+        Pt[] points = [P(.9, 5.9, z), P(3.6, 5.9, z), P(3.6, 2.2, z), P(6.4, 2.2, z)];
+        return "M" + string.Join("L", points.Select(p => $"{F(p.X)} {F(p.Y)}"));
+    }
+
+    private static Pt Pin(double z) => P(3.6, D / 2, z);
+
+    private static string LevelName(int level) =>
+        level == Levels - 1 ? "RF" : $"L{(level + 1).ToString("00", CultureInfo.InvariantCulture)}";
+
+    private static string Elevation(int level) =>
+        level == 0 ? "±0.00" : "+" + (level * FloorHeight).ToString("0.00", CultureInfo.InvariantCulture);
+
+    private static string Shorten(string text)
+    {
+        text = text.Trim();
+        return text.Length <= MaxTagLength ? text : text[..(MaxTagLength - 1)] + "…";
+    }
+}
