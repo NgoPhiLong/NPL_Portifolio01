@@ -165,18 +165,19 @@
       "title": { "en": "pyNPL — pyRevit Toolkit (Python)", "vi": "pyNPL — Bộ công cụ pyRevit (Python)" },
       "category": { "en": "Automation", "vi": "Tự động hóa" },
       "summary": {
-        "en": "A personal pyRevit extension in Python: tagging checks, sheet and print tools, framing and beam-mark utilities, annotation and view display helpers.",
-        "vi": "Extension pyRevit cá nhân viết bằng Python: kiểm tra tag thiếu, công cụ sheet và in ấn, tiện ích dầm / đánh mã dầm, hỗ trợ ghi chú và hiển thị view."
+        "en": "A personal pyRevit extension with 180+ Python tools for structural BIM: sheets and printing, tagging, framing and beam marks, grids, display control and project setup.",
+        "vi": "Extension pyRevit cá nhân với hơn 180 công cụ Python cho BIM kết cấu: sheet và in ấn, tag, dầm và đánh mã dầm, lưới trục, điều khiển hiển thị và thiết lập dự án."
       },
       "description": {
-        "en": "Ribbon groups: Utilities (Beam / Column Missing Tag, Browser Highlight, Tab Color, Sheets, PrintSet, PrintSetBySchedule, DimGrids, Grid-Level, Overrides, Select, SetInfo, Dimension, Zoom, SetupDoc, SteelWork, TagUtils, AutoBeamMark, z_pyFam) and Model (3D, EditModel, Modelling, BeamTypeMark, BeamTypeSub, Framing, Beam_Span, MatchType, SlabMark).",
-        "vi": "Các nhóm trên ribbon: Utilities (Beam / Column Missing Tag, Browser Highlight, Tab Color, Sheets, PrintSet, PrintSetBySchedule, DimGrids, Grid-Level, Overrides, Select, SetInfo, Dimension, Zoom, SetupDoc, SteelWork, TagUtils, AutoBeamMark, z_pyFam) và Model (3D, EditModel, Modelling, BeamTypeMark, BeamTypeSub, Framing, Beam_Span, MatchType, SlabMark)."
+        "en": "A pyRevit tab with five panels — Utilities, Model, Display, Annotation and Info — plus a shared Python library. Scripts are grouped into stacks and pulldowns so frequent actions stay one click away.",
+        "vi": "Tab pyRevit gồm năm panel — Utilities, Model, Display, Annotation và Info — cùng thư viện Python dùng chung. Các script được gom vào stack và pulldown để thao tác thường dùng chỉ cần một cú nhấp."
       },
       "highlights": [
-        { "en": "Missing-tag checks for beams and columns, shown on sheets", "vi": "Kiểm tra dầm / cột thiếu tag và hiển thị trên sheet" },
-        { "en": "Batch printing by print set or schedule", "vi": "In hàng loạt theo print set hoặc schedule" },
-        { "en": "Beam marking and span tools: AutoBeamMark, BeamTypeMark, Beam_Span, SlabMark", "vi": "Công cụ đánh mã và nhịp dầm: AutoBeamMark, BeamTypeMark, Beam_Span, SlabMark" },
-        { "en": "Grid / level dimensioning, view checks and display helpers", "vi": "Ghi kích thước lưới / cao độ, kiểm tra view và hỗ trợ hiển thị" }
+        { "en": "Utilities: sheets and viewports (batch create views from Excel, align / reorder viewports, revisions), PrintSet / PrintSetBySchedule, missing-tag checks for beams, columns and piles, quick tagging", "vi": "Utilities: sheet và viewport (tạo view hàng loạt từ Excel, căn / sắp xếp viewport, revision), PrintSet / PrintSetBySchedule, kiểm tra thiếu tag dầm, cột, cọc, tag nhanh" },
+        { "en": "Model: beam type marks, beam span and slab marks, framing tools, 3D section-box orientation, batch type change and wall editing", "vi": "Model: đánh mã loại dầm, nhịp dầm và mã sàn, công cụ framing, xoay section box 3D, đổi type hàng loạt và chỉnh vách" },
+        { "en": "Grids and dimensions: DimGrids, grid bubbles, trim grids, beam-centre dimensions, zoom to grid intersections", "vi": "Lưới trục và kích thước: DimGrids, bong bóng lưới, cắt lưới, dim tâm dầm, zoom đến giao điểm lưới" },
+        { "en": "Project setup and steel work: sync grids / levels and copy elements from links, shared parameters, filters, steel beam connections and splice symbols", "vi": "Thiết lập dự án và kết cấu thép: đồng bộ lưới / cao độ và copy cấu kiện từ link, shared parameter, filter, liên kết và ký hiệu nối dầm thép" },
+        { "en": "Display and Annotation: toggle overrides and linked-model visibility, view checks, Family Browser, stair-lift detailing", "vi": "Display và Annotation: bật / tắt override và hiển thị link, kiểm tra view, Family Browser, chi tiết thang nâng" }
       ],
       "tags": [ "Python", "pyRevit", "Revit API" ],
       "image": "images/pyrevit-ribbon.png",
@@ -186,23 +187,23 @@
     },
     {
       "id": "revit-addin-suite",
-      "title": { "en": "Custom Revit Add-in Suite (C#)", "vi": "Bộ Add-in Revit tự phát triển (C#)" },
+      "title": { "en": "S.BIM — Custom Revit Add-in Suite (C#)", "vi": "S.BIM — Bộ Add-in Revit tự phát triển (C#)" },
       "category": { "en": "Automation", "vi": "Tự động hóa" },
       "summary": {
-        "en": "A full Revit ribbon of 25+ in-house C# tools covering utilities, project setup, modelling, export and an assistant.",
-        "vi": "Một ribbon Revit hoàn chỉnh gồm hơn 25 công cụ C# tự phát triển: tiện ích, thiết lập dự án, dựng mô hình, xuất dữ liệu và trợ lý."
+        "en": "An in-house S.BIM ribbon tab with 20+ C# / WPF tools for parameters, views, schedules, project layouts, modelling and export.",
+        "vi": "Tab ribbon S.BIM tự phát triển với hơn 20 công cụ C# / WPF: tham số, view, bảng thống kê, mặt bằng định vị, dựng mô hình và xuất dữ liệu."
       },
       "description": {
-        "en": "Ribbon groups: Utilities (Parameter Manager, S.Reorder, S.Table, Filter++, View Manager, Oh Sheet!), Personalize (S.Browser), Project (View Util, Opening 3D View, sFam, Steel Detail, column / beam-slab / foundation locators), Model (Rhino Inside, Auto Join, Pit Model, DirectShape → Family, Survey Coordinates), S.Export (S.Export Pro) and Assistant (S.Assistant).",
-        "vi": "Các nhóm trên ribbon: Utilities (Parameter Manager, S.Reorder, S.Table, Filter++, View Manager, Oh Sheet!), Personalize (S.Browser), Project (View Util, Opening 3D View, sFam, Steel Detail, định vị cột / dầm sàn / móng), Model (Rhino Inside, Auto Join, Pit Model, DirectShape → Family, Survey Coordinates), S.Export (S.Export Pro) và Assistant (S.Assistant)."
+        "en": "Six ribbon groups — Utilities, Personalize, Project, Model, S.Export and Assistant — loaded as modules by one Revit application and shipped in a single per-user MSI installer.",
+        "vi": "Sáu nhóm trên ribbon — Utilities, Personalize, Project, Model, S.Export và Assistant — được nạp theo từng module bởi một Revit application và đóng gói trong một bộ cài MSI cho từng người dùng."
       },
       "highlights": [
-        { "en": "Utilities: Parameter Manager, S.Reorder, S.Table, Filter++, View Manager, Oh Sheet!", "vi": "Utilities: Parameter Manager, S.Reorder, S.Table, Filter++, View Manager, Oh Sheet!" },
-        { "en": "Project: View Util, Opening 3D View, sFam, Steel Detail, element locators", "vi": "Project: View Util, Opening 3D View, sFam, Steel Detail, công cụ định vị cấu kiện" },
-        { "en": "Model: Rhino Inside, Auto Join, Pit Model, DirectShape → Family, Survey Coordinates", "vi": "Model: Rhino Inside, Auto Join, Pit Model, DirectShape → Family, Survey Coordinates" },
-        { "en": "S.Export Pro and S.Assistant for export and in-app help", "vi": "S.Export Pro và S.Assistant hỗ trợ xuất dữ liệu và trợ giúp ngay trong Revit" }
+        { "en": "Utilities: Parameter Manager (project / shared parameters, transfer between families), S.Reorder (filter and number parameters), S.Table (link Excel ranges to schedules), Filter++, View Manager (views, templates, View Range), Oh Sheet!", "vi": "Utilities: Parameter Manager (project / shared parameter, chuyển tham số giữa family), S.Reorder (lọc và đánh số tham số), S.Table (liên kết vùng Excel với schedule), Filter++, View Manager (view, template, View Range), Oh Sheet!" },
+        { "en": "Project: View Util (PDF overlay, markup tracking, view → Drafting / Legend), Opening 3D View, sFam (family manager), Steel Detail (steel connection details), column / beam-slab / foundation layout plans", "vi": "Project: View Util (đối chiếu PDF, theo dõi markup, chuyển view sang Drafting / Legend), Opening 3D View, sFam (quản lý family), Steel Detail (chi tiết liên kết thép), mặt bằng định vị cột / dầm sàn / móng" },
+        { "en": "Model: Rhino Inside, Auto Join, Pit Model (lift / escalator pits), DirectShape → Family, Survey Coordinates", "vi": "Model: Rhino Inside, Auto Join, Pit Model (hố pit thang máy / thang cuốn), DirectShape → Family, Survey Coordinates" },
+        { "en": "S.Browser (custom Project Browser), S.Export Pro and S.Assistant — an offline Vietnamese-language assistant to count, find, select, colour elements and edit parameters", "vi": "S.Browser (Project Browser tùy biến), S.Export Pro và S.Assistant — trợ lý offline tiếng Việt để đếm, tìm, chọn, tô màu phần tử và sửa tham số" }
       ],
-      "tags": [ "C#", "Revit API", "WPF", "Rhino Inside" ],
+      "tags": [ "C#", "Revit API", "WPF", "Rhino Inside", "WiX MSI" ],
       "image": "images/addin-ribbon.png",
       "icon": "sliders",
       "year": "2025",
@@ -321,37 +322,37 @@
       "year": "2020"
     },
     {
-      "id": "addin-precast",
-      "title": { "en": "Add-in: Precast & Shop Automation", "vi": "Add-in: Tự động hóa Precast & Shop" },
+      "id": "addin-navisworks",
+      "title": { "en": "Navisworks Plugins: AutoClash & Floor Opening Viewpoints", "vi": "Plugin Navisworks: AutoClash & Viewpoint lỗ mở sàn" },
       "category": { "en": "Automation", "vi": "Tự động hóa" },
       "summary": {
-        "en": "A Revit ribbon add-in with a WPF interface that automatically models precast elements, creates shop drawings and numbers parts.",
-        "vi": "Add-in Revit với giao diện WPF tự động dựng cấu kiện lắp ghép, tạo bản vẽ shop và đánh số cấu kiện."
+        "en": "C# plugins for Navisworks Manage 2026 that automate clash tests and create viewpoints for floor openings.",
+        "vi": "Plugin C# cho Navisworks Manage 2026 tự động hóa clash test và tạo viewpoint cho các lỗ mở sàn."
       },
       "highlights": [
-        { "en": "Tech stack: C#, Revit API, WPF (MVVM/OOP)", "vi": "Công nghệ: C#, Revit API, WPF (MVVM/OOP)" },
-        { "en": "75% fewer manual operations", "vi": "Giảm 75% thao tác thủ công" },
-        { "en": "Eliminates part-labelling errors", "vi": "Loại bỏ sai sót đánh nhãn" }
+        { "en": "AutoClash: builds clash tests and runs in batch mode without UI", "vi": "AutoClash: tạo clash test và chạy hàng loạt (batch) không cần giao diện" },
+        { "en": "Re-runs update existing tests and keep status, comments and grouping", "vi": "Chạy lại sẽ cập nhật test hiện có, giữ nguyên trạng thái, ghi chú và nhóm" },
+        { "en": "FloorOpeningViewpoints: saved viewpoints for floor openings", "vi": "FloorOpeningViewpoints: tạo saved viewpoint cho các lỗ mở sàn" }
       ],
-      "tags": [ "C#", "Revit API", "WPF" ],
-      "icon": "sliders",
+      "tags": [ "C#", "Navisworks API", "Clash detection" ],
+      "icon": "crosshair",
       "year": "2025",
       "featured": true
     },
     {
-      "id": "addin-boq",
-      "title": { "en": "Add-in: Data & BOQ Management", "vi": "Add-in: Quản lý thông tin & BOQ" },
+      "id": "addin-mcp",
+      "title": { "en": "Revit MCP Server", "vi": "Revit MCP Server" },
       "category": { "en": "Automation", "vi": "Tự động hóa" },
       "summary": {
-        "en": "C# / Python tools to sync parameters, extract quantities to Excel and gate model quality before publishing.",
-        "vi": "Công cụ C# / Python đồng bộ tham số, xuất khối lượng ra Excel và kiểm soát chất lượng trước khi xuất bản."
+        "en": "A Revit add-in plus MCP server that lets AI clients read and QA a Revit model through a named-pipe bridge.",
+        "vi": "Add-in Revit kèm MCP server cho phép các AI client đọc và kiểm tra (QA) mô hình Revit qua cầu nối named pipe."
       },
       "highlights": [
-        { "en": "Bulk parameter assignment and checks per BEP", "vi": "Gán và kiểm tra tham biến hàng loạt theo chuẩn BEP" },
-        { "en": "Quantity take-off for rebar, PT cables and steel", "vi": "Trích xuất khối lượng rebar, cáp PT, kết cấu thép" },
-        { "en": "Instant warnings for elements missing data", "vi": "Cảnh báo tức thì cấu kiện thiếu dữ liệu" }
+        { "en": "Write tools only preview; changes apply after confirm, in a single transaction", "vi": "Công cụ ghi chỉ xem trước; chỉ áp dụng sau khi xác nhận, trong một transaction" },
+        { "en": "Shared tool catalog (netstandard) used by the Revit add-in and the .NET 8 server", "vi": "Catalog công cụ dùng chung (netstandard) cho add-in Revit và server .NET 8" },
+        { "en": "QA / QC tools for model checking", "vi": "Công cụ QA / QC kiểm tra mô hình" }
       ],
-      "tags": [ "C#", "Python", "Excel", "BOQ" ],
+      "tags": [ "C#", "MCP", "Revit API", ".NET 8" ],
       "icon": "database",
       "year": "2025"
     },
