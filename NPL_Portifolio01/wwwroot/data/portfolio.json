@@ -314,6 +314,99 @@
       "featured": true
     },
     {
+      "id": "steel-shopdrawing",
+      "title": { "en": "Steel Structure Modelling & Shop Drawings", "vi": "Mô hình & Shopdrawing kết cấu thép" },
+      "category": { "en": "Structural BIM", "vi": "BIM kết cấu" },
+      "summary": {
+        "en": "3D steel-frame model with beam–column connection details and anchor bolt / base plate shop drawings.",
+        "vi": "Mô hình khung thép 3D cùng bản vẽ chi tiết liên kết dầm–cột và bulông neo / bản đế."
+      },
+      "description": {
+        "en": "Modelled a multi-bay steel-framed building in Revit and produced fabrication drawings for connections (CT1–CT9, MC1–MC9 at 1:20, each with a 3D detail) and anchor bolt and base plate details (AB1–AB7) with grouting, stiffeners and concrete pedestals.",
+        "vi": "Dựng mô hình khung thép nhiều nhịp trong Revit và triển khai bản vẽ chế tạo cho các liên kết (CT1–CT9, MC1–MC9 tỷ lệ 1:20, mỗi chi tiết kèm hình 3D) cùng chi tiết bulông neo và bản đế (AB1–AB7) với vữa không co ngót, sườn tăng cứng và bệ bê tông."
+      },
+      "highlights": [
+        { "en": "Beam–column connections and column bases at 1:20 with 3D views", "vi": "Liên kết dầm–cột và chân cột tỷ lệ 1:20 kèm hình 3D" },
+        { "en": "Anchor bolts AB1–AB7 with sections 1-1 to 7-7", "vi": "Bulông neo AB1–AB7 kèm mặt cắt 1-1 đến 7-7" },
+        { "en": "Full steel frame model: columns, primary and secondary beams", "vi": "Mô hình khung thép đầy đủ: cột, dầm chính và dầm phụ" }
+      ],
+      "tags": [ "Revit", "Steel", "Shop drawing", "Connections" ],
+      "image": "images/bim-p3-1.jpg",
+      "gallery": [
+        { "image": "images/bim-p3-1.jpg", "caption": { "en": "3D steel frame model", "vi": "Mô hình khung thép 3D" } },
+        { "image": "images/bim-p1-1.jpg", "caption": { "en": "Steel connection details CT / MC", "vi": "Chi tiết liên kết thép CT / MC" } },
+        { "image": "images/bim-p3-2.jpg", "caption": { "en": "Anchor bolt and base plate details", "vi": "Chi tiết bulông neo và bản đế" } }
+      ],
+      "icon": "layers",
+      "year": "2025"
+    },
+    {
+      "id": "rc-beam-shopdrawing",
+      "title": { "en": "RC Beam Shop Drawings – Central Gate Stage", "vi": "Shopdrawing dầm BTCT – Central Gate Stage" },
+      "category": { "en": "Structural BIM", "vi": "BIM kết cấu" },
+      "summary": {
+        "en": "Reinforced-concrete beam shop drawings with 3D beams, 16 sections and MEP sleeve openings, approved by the AEO CCB.",
+        "vi": "Shopdrawing dầm BTCT với dầm 3D, 16 mặt cắt và lỗ mở sleeve MEP, được AEO CCB phê duyệt."
+      },
+      "description": {
+        "en": "Detailed beams 5-B501 and 5-B502 with full reinforcement, sections and 3D views, including the MEP openings and sleeves coordinated into the beams.",
+        "vi": "Triển khai chi tiết dầm 5-B501 và 5-B502 với cốt thép đầy đủ, mặt cắt và hình 3D, bao gồm các lỗ mở và sleeve MEP đã phối hợp vào dầm."
+      },
+      "highlights": [
+        { "en": "Beams 5-B501 / 5-B502 with Sections 1–16", "vi": "Dầm 5-B501 / 5-B502 kèm Mặt cắt 1–16" },
+        { "en": "MEP openings and sleeves coordinated in the beams", "vi": "Lỗ mở và sleeve MEP được phối hợp trong dầm" },
+        { "en": "Approved by AEO CCB", "vi": "Được AEO CCB phê duyệt" }
+      ],
+      "tags": [ "Revit", "RC", "Shop drawing", "Rebar" ],
+      "image": "images/bim-p1-2.jpg",
+      "icon": "grid",
+      "year": "2025"
+    },
+    {
+      "id": "highrise-structure-models",
+      "title": { "en": "High-rise Structural Revit Models", "vi": "Mô hình kết cấu nhà cao tầng trên Revit" },
+      "category": { "en": "Structural BIM", "vi": "BIM kết cấu" },
+      "summary": {
+        "en": "Structural models of high-rise towers on podium and basement, including pile foundations.",
+        "vi": "Mô hình kết cấu các tòa tháp cao tầng trên podium và tầng hầm, bao gồm móng cọc."
+      },
+      "highlights": [
+        { "en": "Twin-tower and single-tower models of 30+ floors", "vi": "Mô hình hai tòa tháp và một tòa tháp trên 30 tầng" },
+        { "en": "Podium, basement and pile foundation modelled", "vi": "Dựng podium, tầng hầm và móng cọc" }
+      ],
+      "tags": [ "Revit", "High-rise", "Structure", "Piles" ],
+      "image": "images/bim-p2-1.jpg",
+      "gallery": [
+        { "image": "images/bim-p2-1.jpg", "caption": { "en": "Two towers on podium and piles", "vi": "Hai tòa tháp trên podium và cọc" } },
+        { "image": "images/bim-p2-2.jpg", "caption": { "en": "Single tower with podium and piles", "vi": "Tòa tháp đơn với podium và cọc" } }
+      ],
+      "icon": "layers",
+      "year": "2024"
+    },
+    {
+      "id": "residential-architecture",
+      "title": { "en": "Residential Architecture – Townhouses & Houses", "vi": "Kiến trúc nhà ở – Nhà phố & nhà riêng lẻ" },
+      "category": { "en": "Architectural BIM", "vi": "BIM kiến trúc" },
+      "summary": {
+        "en": "Revit elevations, sections and perspectives for a 4-storey townhouse and 2–3 storey houses.",
+        "vi": "Mặt đứng, mặt cắt và phối cảnh trên Revit cho nhà phố 4 tầng và nhà 2–3 tầng."
+      },
+      "highlights": [
+        { "en": "Perspective section 1-1 of a 4-storey townhouse with glass roof", "vi": "Phối cảnh mặt cắt 1-1 nhà phố 4 tầng có mái kính" },
+        { "en": "Elevations at 1:75 with steel-box louvers and tiled roofs", "vi": "Mặt đứng tỷ lệ 1:75 với lam hộp thép và mái ngói" }
+      ],
+      "tags": [ "Revit", "Architecture", "Elevation", "Section" ],
+      "image": "images/bim-p4-2.jpg",
+      "gallery": [
+        { "image": "images/bim-p4-1.jpg", "caption": { "en": "Townhouse perspective section 1-1", "vi": "Phối cảnh mặt cắt 1-1 nhà phố" } },
+        { "image": "images/bim-p4-2.jpg", "caption": { "en": "Townhouse elevation A-B", "vi": "Mặt đứng A-B nhà phố" } },
+        { "image": "images/bim-p5-1.jpg", "caption": { "en": "2-storey house elevation D-A", "vi": "Mặt đứng D-A nhà 2 tầng" } },
+        { "image": "images/bim-p5-2.jpg", "caption": { "en": "3-storey house elevation A-B", "vi": "Mặt đứng A-B nhà 3 tầng" } }
+      ],
+      "icon": "layout",
+      "year": "2023"
+    },
+    {
       "id": "str-clash-report",
       "title": { "en": "Structural Clash Report – Basement B1", "vi": "Báo cáo xung đột kết cấu – Tầng hầm B1" },
       "category": { "en": "BIM coordination", "vi": "Điều phối BIM" },
