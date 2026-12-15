@@ -17,7 +17,7 @@
     "location": { "en": "District 4, Ho Chi Minh City", "vi": "Quận 4, TP. Hồ Chí Minh" },
     "email": "philongngo281@gmail.com",
     "phone": "0385 684 013",
-    "cv": "",
+    "cv": { "en": "files/NgoPhiLong-Portfolio-A3.pdf", "vi": "files/NgoPhiLong-Portfolio-A3.pdf" },
     "heroBadges": [ "Revit API", "C# / WPF", "Navisworks", "Precast & PT" ]
   },
 
@@ -36,6 +36,10 @@
       {
         "en": "Few coordinators master both Precast and Post-Tensioning: I check rebar against PT ducts, coordinate precast connections and issue fabrication drawings with controlled steel and cable quantities.",
         "vi": "Rất ít BIM Coordinator nắm vững cả Precast và Post-Tensioning: tôi kiểm tra xung đột cốt thép với ống gen cáp PT, điều phối liên kết precast và xuất bản vẽ chế tạo với khối lượng thép, cáp được kiểm soát."
+      },
+      {
+        "en": "My project experience spans four building types: townhouses (architectural and structural Revit models, elevations and sections), industrial buildings and workshops (steel frames, connections and anchor-bolt shop drawings), high-rise towers (structural models with podium, basement and piles, plus RC, precast and PT detailing) and airports (large-span steel and RC coordination with MEP).",
+        "vi": "Kinh nghiệm của tôi trải qua bốn dạng công trình: nhà phố (mô hình kiến trúc và kết cấu trên Revit, mặt đứng, mặt cắt), nhà xưởng (khung thép, liên kết và bản vẽ chế tạo bulông neo), nhà cao tầng (mô hình kết cấu với podium, tầng hầm, móng cọc cùng chi tiết BTCT, precast và DƯL) và sân bay (điều phối kết cấu thép khẩu độ lớn, BTCT với MEP)."
       },
       {
         "en": "Whenever a task repeats, I automate it with C#, Revit API, WPF (MVVM) and Python — cutting manual work and labelling errors so teams can focus on real engineering.",
@@ -387,22 +391,24 @@
     },
     {
       "id": "str-clash-report",
-      "title": { "en": "Structural Clash Report – Basement B1", "vi": "Báo cáo xung đột kết cấu – Tầng hầm B1" },
+      "title": { "en": "Clash Report", "vi": "Clash Report" },
       "category": { "en": "BIM coordination", "vi": "Điều phối BIM" },
       "summary": {
         "en": "320 structural clashes from Navisworks, each documented with a 3D view, grid location and a bilingual note.",
         "vi": "320 xung đột kết cấu từ Navisworks, mỗi xung đột có ảnh 3D, vị trí theo trục và ghi chú song ngữ."
       },
       "description": {
-        "en": "Compiled the structural clash report for Level B1: every clash is highlighted in the 3D model with its grid reference so designers can resolve it quickly. Most issues are beams against BHS and ceilings, followed by vertical transport (lifts, escalators, travelators).",
-        "vi": "Lập báo cáo xung đột kết cấu tầng B1: mỗi xung đột được tô màu trong mô hình 3D kèm vị trí theo trục để thiết kế xử lý nhanh. Phần lớn là dầm xung đột với BHS và trần, tiếp theo là giao thông đứng (thang máy, thang cuốn, băng chuyền)."
+        "en": "Compiled the structural clash report: every clash is highlighted in the 3D model with its grid reference so designers can resolve it quickly. Most issues are beams against BHS and ceilings, followed by vertical transport (lifts, escalators, travelators).",
+        "vi": "Lập báo cáo xung đột kết cấu: mỗi xung đột được tô màu trong mô hình 3D kèm vị trí theo trục để thiết kế xử lý nhanh. Phần lớn là dầm xung đột với BHS và trần, tiếp theo là giao thông đứng (thang máy, thang cuốn, băng chuyền)."
       },
       "highlights": [
         { "en": "320 clashes documented, one slide per clash", "vi": "320 xung đột, mỗi xung đột một slide" },
         { "en": "Beam vs. BHS (122) and beam vs. ceiling (58)", "vi": "Dầm – BHS (122) và dầm – trần (58)" },
-        { "en": "Lift, escalator and travelator clashes (110+)", "vi": "Xung đột thang máy, thang cuốn, băng chuyền (110+)" }
+        { "en": "Lift, escalator and travelator clashes (110+)", "vi": "Xung đột thang máy, thang cuốn, băng chuyền (110+)" },
+        { "en": "STR / ARC vs. MEP / PCCC: 280+ clashes, 99% closed before construction", "vi": "STR / ARC vs. MEP / PCCC: 280+ xung đột, đóng 99% trước thi công" },
+        { "en": "MEP pipes re-routed through sleeves outside PT anchor zones; led Navisworks meetings", "vi": "Điều phối ống MEP qua lỗ sleeve ngoài vùng neo cáp PT; chủ trì họp Navisworks" }
       ],
-      "tags": [ "Navisworks", "Clash report", "Structure", "Level B1" ],
+      "tags": [ "Navisworks", "Clash report", "Clash detection", "Structure", "MEP" ],
       "image": "images/clash-str-1.jpg",
       "gallery": [
         { "image": "images/clash-str-1.jpg", "caption": { "en": "Beam vs. ceiling", "vi": "Dầm – trần" } },

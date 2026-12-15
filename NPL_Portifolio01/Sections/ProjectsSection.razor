@@ -40,13 +40,23 @@
 
     private static string CategoryKey(LocalizedText category) => category.Get(LocalizedText.FallbackLanguage).Trim();
 
-    private List<(LocalizedText Text, string Key)> Categories => Data.Projects
+    // Display priority: modelling / drafting first, then coordination, then automation.
+    private static int Rank(Project project) => CategoryKey(project.Category).ToLowerInvariant() switch
+    {
+        "bim coordination" => 1,
+        "automation" => 2,
+        _ => 0
+    };
+
+    private List<Project> Ordered => Data.Projects.OrderBy(Rank).ToList();
+
+    private List<(LocalizedText Text, string Key)> Categories => Ordered
         .Where(p => !p.Category.IsEmpty)
         .Select(p => (Text: p.Category, Key: CategoryKey(p.Category)))
         .DistinctBy(c => c.Key, StringComparer.OrdinalIgnoreCase)
         .ToList();
 
-    private IEnumerable<(Project Project, int Position)> VisibleProjects => Data.Projects
+    private IEnumerable<(Project Project, int Position)> VisibleProjects => Ordered
         .Where(p => filter is null || string.Equals(CategoryKey(p.Category), filter, StringComparison.OrdinalIgnoreCase))
         .Select((project, position) => (project, position));
 
