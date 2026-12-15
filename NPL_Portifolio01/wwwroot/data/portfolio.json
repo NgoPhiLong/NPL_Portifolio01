@@ -314,6 +314,33 @@
       "featured": true
     },
     {
+      "id": "str-clash-report",
+      "title": { "en": "Structural Clash Report – Basement B1", "vi": "Báo cáo xung đột kết cấu – Tầng hầm B1" },
+      "category": { "en": "BIM coordination", "vi": "Điều phối BIM" },
+      "summary": {
+        "en": "320 structural clashes from Navisworks, each documented with a 3D view, grid location and a bilingual note.",
+        "vi": "320 xung đột kết cấu từ Navisworks, mỗi xung đột có ảnh 3D, vị trí theo trục và ghi chú song ngữ."
+      },
+      "description": {
+        "en": "Compiled the structural clash report for Level B1: every clash is highlighted in the 3D model with its grid reference so designers can resolve it quickly. Most issues are beams against BHS and ceilings, followed by vertical transport (lifts, escalators, travelators).",
+        "vi": "Lập báo cáo xung đột kết cấu tầng B1: mỗi xung đột được tô màu trong mô hình 3D kèm vị trí theo trục để thiết kế xử lý nhanh. Phần lớn là dầm xung đột với BHS và trần, tiếp theo là giao thông đứng (thang máy, thang cuốn, băng chuyền)."
+      },
+      "highlights": [
+        { "en": "320 clashes documented, one slide per clash", "vi": "320 xung đột, mỗi xung đột một slide" },
+        { "en": "Beam vs. BHS (122) and beam vs. ceiling (58)", "vi": "Dầm – BHS (122) và dầm – trần (58)" },
+        { "en": "Lift, escalator and travelator clashes (110+)", "vi": "Xung đột thang máy, thang cuốn, băng chuyền (110+)" }
+      ],
+      "tags": [ "Navisworks", "Clash report", "Structure", "Level B1" ],
+      "image": "images/clash-str-1.jpg",
+      "gallery": [
+        { "image": "images/clash-str-1.jpg", "caption": { "en": "Beam vs. ceiling", "vi": "Dầm – trần" } },
+        { "image": "images/clash-str-2.jpg", "caption": { "en": "Beam vs. BHS", "vi": "Dầm – BHS" } },
+        { "image": "images/clash-str-3.jpg", "caption": { "en": "Beam vs. lift", "vi": "Dầm – thang máy" } }
+      ],
+      "icon": "crosshair",
+      "year": "2026"
+    },
+    {
       "id": "clash-resolution",
       "title": { "en": "Clash Resolution: Before & After", "vi": "Giải quyết xung đột kỹ thuật" },
       "category": { "en": "BIM coordination", "vi": "Điều phối BIM" },
