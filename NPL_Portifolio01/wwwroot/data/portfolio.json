@@ -237,15 +237,15 @@
     },
     {
       "id": "isg-palladian",
-      "title": { "en": "Precast, PT & Reinforcement Detailing – ISG Palladian", "vi": "Precast, Cáp DƯL & Chi tiết cốt thép – ISG Palladian" },
+      "title": { "en": "Precast, PT & Reinforcement Detailing", "vi": "Precast, Cáp DƯL & Chi tiết cốt thép" },
       "category": { "en": "PT & REO", "vi": "PT & REO" },
       "summary": {
         "en": "Bottom and top reinforcement plus a 220-tendon post-tensioning layout over a curved slab, with precast and rebar-vs-PT coordination.",
         "vi": "Cốt thép lớp dưới, lớp trên và sơ đồ 220 tao cáp dự ứng lực trên sàn cong, kèm phối hợp precast và cốt thép – cáp PT."
       },
       "description": {
-        "en": "Detailed the ground-floor transfer slab of the ISG Palladian towers: bottom and top reinforcement (N12–N36 bars at 200/250 mm, Z-bars, fold anchorage and trench-drain details) and the post-tensioning plan with tendon numbering, strand counts, flat/drape heights and grid-based tendon groups.",
-        "vi": "Triển khai chi tiết sàn tầng trệt của các tòa tháp ISG Palladian: cốt thép lớp dưới và lớp trên (thép N12–N36 bước 200/250 mm, Z-bar, neo gập và chi tiết rãnh thoát nước) cùng bản vẽ cáp dự ứng lực với đánh số tao cáp, số sợi, cao độ phẳng/võng và nhóm cáp theo trục."
+        "en": "Detailed the ground-floor transfer slab of a tower project: bottom and top reinforcement (N12–N36 bars at 200/250 mm, Z-bars, fold anchorage and trench-drain details) and the post-tensioning plan with tendon numbering, strand counts, flat/drape heights and grid-based tendon groups.",
+        "vi": "Triển khai chi tiết sàn tầng trệt của một dự án tháp: cốt thép lớp dưới và lớp trên (thép N12–N36 bước 200/250 mm, Z-bar, neo gập và chi tiết rãnh thoát nước) cùng bản vẽ cáp dự ứng lực với đánh số tao cáp, số sợi, cao độ phẳng/võng và nhóm cáp theo trục."
       },
       "highlights": [
         { "en": "Bottom & top reinforcement plans (N12 / N16 / N24 / N32 / N36)", "vi": "Bản vẽ cốt thép lớp dưới & lớp trên (N12 / N16 / N24 / N32 / N36)" },
@@ -262,7 +262,7 @@
         { "image": "images/isg-top-reo.jpg", "caption": { "en": "Top reinforcement plan", "vi": "Cốt thép lớp trên" } },
         { "image": "images/isg-pt-plan.jpg", "caption": { "en": "Post-tensioning plan", "vi": "Bản vẽ cáp dự ứng lực" } }
       ],
-      "pdfUrl": "files/ISG-Palladian-PT-REO.pdf",
+      "pdfUrl": "files/PT-REO-Drawings.pdf",
       "icon": "grid",
       "year": "2025",
       "featured": true
@@ -325,7 +325,7 @@
     },
     {
       "id": "rc-beam-shopdrawing",
-      "title": { "en": "RC Beam Shop Drawings – Central Gate Stage", "vi": "Shopdrawing dầm BTCT – Central Gate Stage" },
+      "title": { "en": "RC Beam Shop Drawings", "vi": "Shopdrawing dầm BTCT" },
       "category": { "en": "Structural BIM", "vi": "BIM kết cấu" },
       "summary": {
         "en": "Reinforced-concrete beam shop drawings with 3D beams, 16 sections and MEP sleeve openings, approved by the AEO CCB.",
