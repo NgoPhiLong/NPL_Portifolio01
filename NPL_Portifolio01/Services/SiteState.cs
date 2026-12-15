@@ -107,12 +107,12 @@ public sealed class SiteState(HttpClient http, IJSRuntime js)
         ActiveSectionChanged?.Invoke();
     }
 
-    // Section order on the page and in the navigation: the work comes first.
+    // Section order on the page and in the navigation:     the introduction comes first.
     private static List<string> BuildNavSections(PortfolioData data)
     {
         var sections = new List<string>();
-        if (data.Projects.Count > 0) sections.Add("projects");
-        if (data.About.Paragraphs.Count > 0 || data.About.Facts.Count > 0 || data.About.Stats.Count > 0) sections.Add("about");
+            if (data.About.Paragraphs.Count > 0 || data.About.Facts.Count > 0 || data.About.Stats.Count > 0) sections.Add("about");
+            if (data.Projects.Count > 0) sections.Add("projects");
         if (data.SkillGroups.Count > 0 || data.Toolbox.Count > 0) sections.Add("skills");
         if (data.Experience.Count > 0 || data.Education.Count > 0) sections.Add("experience");
         sections.Add("contact");

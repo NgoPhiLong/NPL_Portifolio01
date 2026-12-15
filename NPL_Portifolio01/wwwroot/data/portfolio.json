@@ -232,35 +232,12 @@
       "featured": true
     },
     {
-      "id": "precast-pt",
-      "title": { "en": "Precast & Post-Tensioning", "vi": "Precast & Cáp dự ứng lực" },
-      "category": { "en": "Structural BIM", "vi": "BIM kết cấu" },
-      "summary": {
-        "en": "Precast beams, columns, walls and stairs coordinated with rebar and PT cables at Rincovitch.",
-        "vi": "Điều phối dầm, cột, vách, cầu thang precast cùng cốt thép và cáp PT tại Rincovitch."
-      },
-      "description": {
-        "en": "Coordinated precast elements and connections, checked rebar against PT duct clashes, and issued fabrication drawings with controlled steel and cable quantities.",
-        "vi": "Điều phối cấu kiện và liên kết precast, kiểm tra xung đột cốt thép với ống gen cáp PT, xuất bản vẽ chế tạo và kiểm soát khối lượng cáp/thép."
-      },
-      "highlights": [
-        { "en": "Precast elements: beams, columns, walls, stairs & connections", "vi": "Cấu kiện precast: dầm, cột, vách, cầu thang & liên kết" },
-        { "en": "Rebar vs. PT duct clash checking", "vi": "Kiểm tra xung đột cốt thép với ống gen cáp PT" },
-        { "en": "Shop drawings and BOQ control", "vi": "Xuất bản vẽ chế tạo và kiểm soát BOQ" },
-        { "en": "140+ connections: Zero Hard Clashes", "vi": "140+ nút liên kết: Zero Hard Clashes" }
-      ],
-      "tags": [ "Precast", "Rebar", "Post-tensioning", "Revit" ],
-      "icon": "grid",
-      "year": "2025",
-      "featured": true
-    },
-    {
       "id": "isg-palladian",
-      "title": { "en": "ISG Palladian – PT & Reinforcement Detailing", "vi": "ISG Palladian – Cáp DƯL & Chi tiết cốt thép" },
+      "title": { "en": "Precast, PT & Reinforcement Detailing – ISG Palladian", "vi": "Precast, Cáp DƯL & Chi tiết cốt thép – ISG Palladian" },
       "category": { "en": "PT & REO", "vi": "PT & REO" },
       "summary": {
-        "en": "Ground floor Part 1: bottom and top reinforcement plus a 220-tendon post-tensioning layout over a curved slab.",
-        "vi": "Sàn tầng trệt Phần 1: cốt thép lớp dưới, lớp trên và sơ đồ 220 tao cáp dự ứng lực trên sàn cong."
+        "en": "Bottom and top reinforcement plus a 220-tendon post-tensioning layout over a curved slab, with precast and rebar-vs-PT coordination.",
+        "vi": "Cốt thép lớp dưới, lớp trên và sơ đồ 220 tao cáp dự ứng lực trên sàn cong, kèm phối hợp precast và cốt thép – cáp PT."
       },
       "description": {
         "en": "Detailed the ground-floor transfer slab of the ISG Palladian towers: bottom and top reinforcement (N12–N36 bars at 200/250 mm, Z-bars, fold anchorage and trench-drain details) and the post-tensioning plan with tendon numbering, strand counts, flat/drape heights and grid-based tendon groups.",
@@ -270,9 +247,11 @@
         { "en": "Bottom & top reinforcement plans (N12 / N16 / N24 / N32 / N36)", "vi": "Bản vẽ cốt thép lớp dưới & lớp trên (N12 / N16 / N24 / N32 / N36)" },
         { "en": "Post-tensioning plan: 220 numbered tendons of 3–5 strands", "vi": "Bản vẽ cáp DƯL: 220 tao cáp đánh số, mỗi tao 3–5 sợi" },
         { "en": "Fold anchorage, Z-bars, construction joints and trench-drain details", "vi": "Chi tiết neo gập, Z-bar, mạch ngừng và rãnh thoát nước" },
-        { "en": "Coordinated with the 3D structural model", "vi": "Phối hợp cùng mô hình kết cấu 3D" }
+        { "en": "Coordinated with the 3D structural model", "vi": "Phối hợp cùng mô hình kết cấu 3D" },
+        { "en": "Precast beams, columns, walls, stairs & connections coordinated with rebar and PT (Rincovitch)", "vi": "Điều phối precast: dầm, cột, vách, cầu thang & liên kết cùng cốt thép và cáp PT (Rincovitch)" },
+        { "en": "Rebar vs. PT duct clash checking; 140+ connections with zero hard clashes", "vi": "Kiểm tra xung đột cốt thép với ống gen cáp PT; 140+ nút liên kết, zero hard clashes" }
       ],
-      "tags": [ "Post-tensioning", "Reinforcement", "Detailing", "3D model" ],
+      "tags": [ "Precast", "Post-tensioning", "Reinforcement", "Detailing", "3D model" ],
       "image": "images/isg-3d.jpg",
       "gallery": [
         { "image": "images/isg-bottom-reo.jpg", "caption": { "en": "Bottom reinforcement plan", "vi": "Cốt thép lớp dưới" } },
@@ -509,24 +488,6 @@
       "tags": [ "C#", "MCP", "Revit API", ".NET 8" ],
       "icon": "database",
       "year": "2025"
-    },
-    {
-      "id": "portfolio",
-      "title": { "en": "Personal Portfolio", "vi": "Portfolio cá nhân" },
-      "category": "Web",
-      "summary": {
-        "en": "This website — a bilingual, data-driven portfolio built with Blazor WebAssembly and hosted on GitHub Pages.",
-        "vi": "Chính trang web này — portfolio song ngữ, quản lý nội dung bằng JSON, xây dựng bằng Blazor WebAssembly và chạy trên GitHub Pages."
-      },
-      "highlights": [
-        { "en": "Instant English / Vietnamese switching", "vi": "Chuyển đổi tiếng Anh / tiếng Việt tức thì" },
-        { "en": "Automatic deployment with GitHub Actions", "vi": "Tự động triển khai bằng GitHub Actions" }
-      ],
-      "tags": [ "Blazor WebAssembly", "C#", "CSS", "GitHub Actions" ],
-      "icon": "layout",
-      "year": "2026",
-      "repoUrl": "https://github.com/NgoPhiLong/NPL_Portifolio01",
-      "demoUrl": "https://ngophilong.github.io/NPL_Portifolio01/"
     }
   ],
 

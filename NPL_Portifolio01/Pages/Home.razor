@@ -7,13 +7,13 @@
 
 <HeroSection />
 
-@if (Site.HasSection("projects"))
-{
-    <ProjectsSection />
-}
 @if (Site.HasSection("about"))
 {
     <AboutSection />
+}
+@if (Site.HasSection("projects"))
+{
+    <ProjectsSection />
 }
 @if (Site.HasSection("skills"))
 {
