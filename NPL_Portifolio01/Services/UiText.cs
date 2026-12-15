@@ -49,6 +49,8 @@ public static class UiText
         ["projects.details"] = ("View details", "Xem chi tiết"),
         ["projects.code"] = ("Source code", "Mã nguồn"),
         ["projects.demo"] = ("Live demo", "Bản demo"),
+        ["projects.pdf"] = ("View full drawing set (PDF)", "Xem bộ bản vẽ đầy đủ (PDF)"),
+        ["projects.gallery"] = ("Drawings", "Bản vẽ"),
         ["projects.highlights"] = ("Highlights", "Điểm nổi bật"),
         ["projects.tech"] = ("Tools & tech", "Công cụ & công nghệ"),
         ["projects.featured"] = ("Featured", "Nổi bật"),

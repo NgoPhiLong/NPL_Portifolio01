@@ -55,9 +55,29 @@
                 </ul>
             }
 
-            @if (!string.IsNullOrWhiteSpace(Project.RepoUrl) || !string.IsNullOrWhiteSpace(Project.DemoUrl))
+            @if (Project.Gallery.Count > 0)
+            {
+                <h4 class="dialog-subtitle">@L("projects.gallery")</h4>
+                <div class="dialog-gallery">
+                    @foreach (var item in Project.Gallery)
+                    {
+                        <a class="gallery-item" href="@item.Image" target="_blank" rel="noopener noreferrer">
+                            <img src="@item.Image" alt="@T(item.Caption)" loading="lazy" decoding="async" />
+                            <span>@T(item.Caption)</span>
+                        </a>
+                    }
+                </div>
+            }
+
+            @if (!string.IsNullOrWhiteSpace(Project.RepoUrl) || !string.IsNullOrWhiteSpace(Project.DemoUrl) || !string.IsNullOrWhiteSpace(Project.PdfUrl))
             {
                 <div class="dialog-actions">
+                    @if (!string.IsNullOrWhiteSpace(Project.PdfUrl))
+                    {
+                        <a class="btn btn-primary" href="@Project.PdfUrl" target="_blank" rel="noopener noreferrer">
+                            <Icon Name="external-link" Size="18" /> @L("projects.pdf")
+                        </a>
+                    }
                     @if (!string.IsNullOrWhiteSpace(Project.DemoUrl))
                     {
                         <a class="btn btn-primary" href="@Project.DemoUrl" target="_blank" rel="noopener noreferrer">

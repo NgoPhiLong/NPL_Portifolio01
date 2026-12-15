@@ -1898,6 +1898,40 @@ main:focus {
     margin-top: 0;
 }
 
+.dialog-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: .9rem;
+}
+
+.gallery-item {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    padding: .5rem;
+    border-radius: var(--radius-md, 12px);
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text-muted);
+    font-size: .85rem;
+    text-decoration: none;
+    transition: border-color .2s, transform .2s;
+}
+
+.gallery-item:hover {
+    border-color: var(--border-strong);
+    transform: translateY(-2px);
+}
+
+.gallery-item img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 8px;
+    background: #fff;
+}
+
 .dialog-actions {
     display: flex;
     flex-wrap: wrap;

@@ -108,7 +108,15 @@ public sealed class Project
     public string? Year { get; set; }
     public string? RepoUrl { get; set; }
     public string? DemoUrl { get; set; }
+    public string? PdfUrl { get; set; }
+    public List<GalleryItem> Gallery { get; set; } = [];
     public bool Featured { get; set; }
+}
+
+public sealed class GalleryItem
+{
+    public string Image { get; set; } = string.Empty;
+    public LocalizedText Caption { get; set; } = LocalizedText.Empty;
 }
 
 public sealed class ContactInfo

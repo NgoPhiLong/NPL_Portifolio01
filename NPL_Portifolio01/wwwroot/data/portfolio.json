@@ -2,280 +2,358 @@
   "profile": {
     "name": "Ngô Phi Long",
     "initials": "NPL",
-    "title": { "en": "BIM & Automation Engineer", "vi": "Kỹ sư BIM & Tự động hóa" },
+    "title": { "en": "BIM Coordinator & Automation Developer", "vi": "Điều phối BIM & Lập trình tự động hóa" },
     "roles": [
       { "en": "BIM Coordinator", "vi": "Điều phối viên BIM" },
       { "en": "Revit API Developer", "vi": "Lập trình viên Revit API" },
-      { "en": "Workflow Automation", "vi": "Tự động hóa quy trình" }
+      { "en": "Precast & Post-Tensioning BIM", "vi": "BIM Precast & Dự ứng lực" }
     ],
     "tagline": {
-      "en": "I coordinate building models and build the tools that automate them — Revit add-ins, Dynamo scripts and data workflows that give project teams hours back every week.",
-      "vi": "Tôi điều phối mô hình công trình và xây dựng công cụ để tự động hóa chúng — từ add-in Revit, script Dynamo đến các luồng dữ liệu giúp đội ngũ dự án tiết kiệm hàng giờ mỗi tuần."
+      "en": "BIM Coordinator with 7+ years in multi-discipline coordination (ARC–STR–MEP), reinforced concrete, steel, precast and post-tensioning. I build custom C#, Revit API, WPF and Python add-ins that automate modelling, documentation and BOQ workflows.",
+      "vi": "BIM Coordinator với hơn 7 năm kinh nghiệm điều phối đa bộ môn (ARC–STR–MEP), kết cấu BTCT, thép, precast và dự ứng lực. Tôi phát triển add-in C#, Revit API, WPF và Python để tự động hóa dựng mô hình, triển khai bản vẽ và bóc khối lượng."
     },
     "availability": { "en": "Open to BIM & automation projects", "vi": "Sẵn sàng cho dự án BIM & tự động hóa" },
-    "heroImage": "",
-    "location": { "en": "Vietnam", "vi": "Việt Nam" },
-    "email": "your.email@example.com",
-    "phone": "",
+    "heroImage": "images/avatar.png",
+    "location": { "en": "District 4, Ho Chi Minh City", "vi": "Quận 4, TP. Hồ Chí Minh" },
+    "email": "philongngo281@gmail.com",
+    "phone": "0385 684 013",
     "cv": "",
-    "heroBadges": [ "Revit API", "Dynamo", "Navisworks", "ISO 19650" ]
+    "heroBadges": [ "Revit API", "C# / WPF", "Navisworks", "Precast & PT" ]
   },
 
   "socials": [
     { "name": "GitHub", "icon": "github", "url": "https://github.com/NgoPhiLong" },
-    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/your-profile" },
-    { "name": "Email", "icon": "mail", "url": "mailto:your.email@example.com" }
+    { "name": "Email", "icon": "mail", "url": "mailto:philongngo281@gmail.com" },
+    { "name": "Phone", "icon": "phone", "url": "tel:+84385684013" }
   ],
 
   "about": {
     "paragraphs": [
       {
-        "en": "Hi! I'm Long — a BIM engineer from Vietnam working where design meets code. I coordinate multidisciplinary models, keep project data reliable and make sure what is drawn on screen can actually be built on site.",
-        "vi": "Xin chào! Tôi là Long — kỹ sư BIM đến từ Việt Nam, làm việc ở nơi thiết kế gặp lập trình. Tôi điều phối mô hình đa bộ môn, giữ cho dữ liệu dự án luôn chính xác và đảm bảo những gì thể hiện trên màn hình có thể thi công được ngoài công trường."
+        "en": "I'm Long — a BIM Coordinator based in Ho Chi Minh City with 7+ years of experience coordinating architecture, structure and MEP models, with deep knowledge of reinforced concrete, steel, precast and post-tensioning systems.",
+        "vi": "Tôi là Long — BIM Coordinator tại TP. Hồ Chí Minh, với hơn 7 năm kinh nghiệm điều phối mô hình kiến trúc, kết cấu và MEP, am hiểu sâu các hệ kết cấu BTCT, thép, precast và dự ứng lực."
       },
       {
-        "en": "Whenever a task repeats, I automate it: Revit add-ins in C#, Dynamo graphs and Python scripts, plus small web tools that turn model data into schedules, checks and dashboards. The goal is always the same — fewer clicks, fewer errors and more time for real design work.",
-        "vi": "Khi một công việc lặp lại, tôi tự động hóa nó: add-in Revit viết bằng C#, graph Dynamo và script Python, cùng các công cụ web nhỏ biến dữ liệu mô hình thành bảng thống kê, báo cáo kiểm tra và dashboard. Mục tiêu luôn là một — ít thao tác hơn, ít sai sót hơn và nhiều thời gian hơn cho công việc thiết kế thực sự."
+        "en": "Few coordinators master both Precast and Post-Tensioning: I check rebar against PT ducts, coordinate precast connections and issue fabrication drawings with controlled steel and cable quantities.",
+        "vi": "Rất ít BIM Coordinator nắm vững cả Precast và Post-Tensioning: tôi kiểm tra xung đột cốt thép với ống gen cáp PT, điều phối liên kết precast và xuất bản vẽ chế tạo với khối lượng thép, cáp được kiểm soát."
       },
       {
-        "en": "I work to ISO 19650 and each project's BIM Execution Plan, and I enjoy helping colleagues adopt new workflows through templates, standards and hands-on training.",
-        "vi": "Tôi làm việc theo ISO 19650 và Kế hoạch thực hiện BIM (BEP) của từng dự án, đồng thời thích giúp đồng nghiệp làm quen với quy trình mới thông qua template, tiêu chuẩn và các buổi đào tạo thực hành."
+        "en": "Whenever a task repeats, I automate it with C#, Revit API, WPF (MVVM) and Python — cutting manual work and labelling errors so teams can focus on real engineering.",
+        "vi": "Khi một công việc lặp lại, tôi tự động hóa bằng C#, Revit API, WPF (MVVM) và Python — giảm thao tác thủ công và sai sót đánh nhãn để đội ngũ tập trung vào công việc kỹ thuật thực sự."
       }
     ],
     "facts": [
-      { "icon": "map-pin", "label": { "en": "Based in", "vi": "Sống tại" }, "value": { "en": "Vietnam", "vi": "Việt Nam" } },
-      { "icon": "briefcase", "label": { "en": "Experience", "vi": "Kinh nghiệm" }, "value": { "en": "5+ years in BIM", "vi": "Hơn 5 năm làm BIM" } },
-      { "icon": "layers", "label": { "en": "Disciplines", "vi": "Bộ môn" }, "value": { "en": "Architecture, Structure, MEP", "vi": "Kiến trúc, Kết cấu, MEP" } },
-      { "icon": "globe", "label": { "en": "Languages", "vi": "Ngôn ngữ" }, "value": { "en": "Vietnamese, English", "vi": "Tiếng Việt, Tiếng Anh" } }
+      { "icon": "map-pin", "label": { "en": "Based in", "vi": "Sống tại" }, "value": { "en": "District 4, HCMC", "vi": "Quận 4, TP.HCM" } },
+      { "icon": "briefcase", "label": { "en": "Experience", "vi": "Kinh nghiệm" }, "value": { "en": "7+ years in BIM (since 2019)", "vi": "Hơn 7 năm làm BIM (từ 2019)" } },
+      { "icon": "layers", "label": { "en": "Disciplines", "vi": "Bộ môn" }, "value": { "en": "ARC, STR, MEP — RC, Steel, Precast, PT", "vi": "ARC, STR, MEP — BTCT, Thép, Precast, PT" } },
+      { "icon": "award", "label": { "en": "Education", "vi": "Học vấn" }, "value": { "en": "B.Eng. Civil Engineering, Van Lang Univ.", "vi": "Kỹ sư Xây dựng, ĐH Văn Lang" } }
     ],
     "stats": [
-      { "value": 5, "suffix": "+", "label": { "en": "Years in BIM", "vi": "Năm kinh nghiệm BIM" } },
-      { "value": 30, "suffix": "+", "label": { "en": "Projects coordinated", "vi": "Dự án đã điều phối" } },
-      { "value": 40, "suffix": "+", "label": { "en": "Automation tools built", "vi": "Công cụ tự động hóa" } },
-      { "value": 2000, "suffix": "+", "label": { "en": "Hours saved by automation", "vi": "Giờ làm việc được tiết kiệm" } }
+      { "value": 7, "suffix": "+", "label": { "en": "Years in BIM", "vi": "Năm kinh nghiệm BIM" } },
+      { "value": 280, "suffix": "+", "label": { "en": "Clashes coordinated on one project", "vi": "Xung đột điều phối trên một dự án" } },
+      { "value": 140, "suffix": "+", "label": { "en": "Precast connections checked", "vi": "Nút liên kết precast đã kiểm tra" } },
+      { "value": 75, "suffix": "%", "label": { "en": "Manual work cut by add-ins", "vi": "Thao tác thủ công giảm nhờ add-in" } }
     ]
   },
 
   "skillGroups": [
     {
-      "title": { "en": "BIM & Coordination", "vi": "BIM & Điều phối" },
+      "title": { "en": "BIM & CDE", "vi": "BIM & CDE" },
       "icon": "layers",
       "skills": [
-        { "name": "Autodesk Revit", "level": 92 },
-        { "name": "Navisworks Manage", "level": 88 },
-        { "name": { "en": "Clash detection & BCF", "vi": "Kiểm tra va chạm & BCF" }, "level": 86 },
-        { "name": "ACC / BIM 360", "level": 80 }
+        { "name": "Autodesk Revit" },
+        { "name": "Navisworks" },
+        { "name": "ACC (Autodesk Construction Cloud)" },
+        { "name": "Rhino" }
       ]
     },
     {
       "title": { "en": "Automation & Code", "vi": "Tự động hóa & Lập trình" },
       "icon": "cpu",
       "skills": [
-        { "name": "Dynamo", "level": 90 },
-        { "name": "C# / Revit API", "level": 85 },
-        { "name": "Python / pyRevit", "level": 80 },
-        { "name": { "en": ".NET & Blazor web tools", "vi": "Công cụ web .NET & Blazor" }, "level": 72 }
+        { "name": "C#" },
+        { "name": "Revit API" },
+        { "name": "WPF (MVVM / OOP)" },
+        { "name": "Python" }
       ]
     },
     {
-      "title": { "en": "Standards & Data", "vi": "Tiêu chuẩn & Dữ liệu" },
-      "icon": "clipboard",
+      "title": { "en": "Structural Specialty", "vi": "Chuyên môn kết cấu" },
+      "icon": "box",
       "skills": [
-        { "name": "ISO 19650" },
-        { "name": "BEP / EIR" },
-        { "name": "IFC / openBIM" },
-        { "name": "COBie" },
-        { "name": "Power BI" },
-        { "name": "Excel / SQL" }
+        { "name": { "en": "Reinforced concrete", "vi": "Bê tông cốt thép" } },
+        { "name": { "en": "Steel structures", "vi": "Kết cấu thép" } },
+        { "name": "Precast" },
+        { "name": { "en": "Post-tensioning", "vi": "Dự ứng lực (PT)" } },
+        { "name": "Scan-to-BIM" },
+        { "name": "BOQ / Quantity take-off" }
       ]
     }
   ],
 
-  "toolbox": [ "AutoCAD", "Civil 3D", "Rhino + Grasshopper", "Solibri", "BIMcollab", "Bluebeam Revu", "Enscape", "Twinmotion", "Power Automate", "Visual Studio", "Git" ],
+  "toolbox": [ "Revit", "Navisworks", "ACC", "Rhino", "ReCap", "Visual Studio", "Python", "Excel", "Git" ],
 
   "experience": [
     {
-      "title": { "en": "BIM & Automation Engineer", "vi": "Kỹ sư BIM & Tự động hóa" },
-      "organization": "Your Company",
+      "title": { "en": "BIM Coordinator", "vi": "BIM Coordinator" },
+      "organization": "ARUP Vietnam",
       "url": "",
-      "period": { "en": "2022 — Present", "vi": "2022 — Hiện tại" },
+      "period": { "en": "08/2025 — Present", "vi": "08/2025 — Hiện tại" },
       "location": { "en": "Ho Chi Minh City", "vi": "TP. Hồ Chí Minh" },
       "description": {
-        "en": "Leading BIM coordination on multidisciplinary building projects and developing in-house automation tools.",
-        "vi": "Phụ trách điều phối BIM cho các dự án công trình đa bộ môn và phát triển công cụ tự động hóa nội bộ."
+        "en": "Coordinating ARC–STR–MEP models and developing Revit API C# add-ins.",
+        "vi": "Điều phối mô hình ARC–STR–MEP và phát triển add-in Revit API bằng C#."
       },
-      "highlights": [
-        {
-          "en": "Run weekly clash-detection cycles across architecture, structure and MEP models, resolving 3,000+ issues before construction.",
-          "vi": "Tổ chức kiểm tra va chạm hằng tuần giữa mô hình kiến trúc, kết cấu và MEP, xử lý hơn 3.000 xung đột trước khi thi công."
-        },
-        {
-          "en": "Built a Revit add-in suite in C# for sheets, parameters and model QA, now used by 50+ colleagues.",
-          "vi": "Xây dựng bộ add-in Revit bằng C# cho sheet, tham số và kiểm tra chất lượng mô hình, hiện được hơn 50 đồng nghiệp sử dụng."
-        },
-        {
-          "en": "Set up the common data environment, naming conventions and BEP templates in line with ISO 19650.",
-          "vi": "Thiết lập môi trường dữ liệu chung (CDE), quy tắc đặt tên và template BEP theo ISO 19650."
-        }
-      ],
-      "tags": [ "Revit", "Navisworks", "Revit API", "C#", "ISO 19650" ]
+      "tags": [ "Revit", "Navisworks", "ACC", "C#", "Revit API" ]
     },
     {
-      "title": { "en": "BIM Modeller", "vi": "Chuyên viên dựng mô hình BIM" },
-      "organization": "Previous Company",
-      "period": "2020 — 2022",
+      "title": { "en": "Structural & Precast BIM", "vi": "BIM Kết cấu & Precast" },
+      "organization": "Rincovitch Consultants",
+      "period": { "en": "10/2024 — 08/2025", "vi": "10/2024 — 08/2025" },
       "location": { "en": "Ho Chi Minh City", "vi": "TP. Hồ Chí Minh" },
       "description": {
-        "en": "Produced Revit models and construction drawings for residential and commercial projects.",
-        "vi": "Dựng mô hình Revit và triển khai bản vẽ thi công cho các dự án nhà ở và thương mại."
+        "en": "Coordinated precast, rebar and post-tensioning cables, and wrote C# add-ins.",
+        "vi": "Điều phối precast, cốt thép, cáp PT và viết add-in C#."
       },
-      "highlights": [
-        {
-          "en": "Created a library of 300+ parametric Revit families with shared parameters for scheduling.",
-          "vi": "Xây dựng thư viện hơn 300 family Revit tham số, dùng shared parameter để thống kê khối lượng."
-        },
-        {
-          "en": "Wrote Dynamo scripts for room numbering, view creation and quantity take-off, cutting drafting time by around 40%.",
-          "vi": "Viết script Dynamo để đánh số phòng, tạo view và bóc tách khối lượng, giảm khoảng 40% thời gian triển khai bản vẽ."
-        }
-      ],
-      "tags": [ "Revit", "Dynamo", "AutoCAD", "Families" ]
+      "tags": [ "Precast", "Rebar", "Post-tensioning", "C#" ]
     },
     {
-      "title": { "en": "Design Intern", "vi": "Thực tập sinh thiết kế" },
-      "organization": { "en": "Design Studio", "vi": "Văn phòng thiết kế" },
-      "period": "2019 — 2020",
+      "title": { "en": "BIM Engineer", "vi": "BIM Engineer" },
+      "organization": "A2B Vietnam",
+      "period": { "en": "02/2021 — 10/2024", "vi": "02/2021 — 10/2024" },
       "location": { "en": "Ho Chi Minh City", "vi": "TP. Hồ Chí Minh" },
       "description": {
-        "en": "Supported the design team with 2D drafting and early Revit modelling while learning BIM workflows.",
-        "vi": "Hỗ trợ đội ngũ thiết kế triển khai bản vẽ 2D và dựng mô hình Revit giai đoạn đầu, đồng thời làm quen với quy trình BIM."
+        "en": "Coordinated ARC–STR–MEP, created templates and RC shop drawings.",
+        "vi": "Phối hợp ARC–STR–MEP, tạo template và shop drawing BTCT."
       },
-      "tags": [ "AutoCAD", "Revit", "SketchUp" ]
+      "tags": [ "Revit", "Template", "Shop Drawing", "RC" ]
+    },
+    {
+      "title": { "en": "BIM Engineer", "vi": "BIM Engineer" },
+      "organization": "Tan Tien BIM (iBIM)",
+      "period": { "en": "07/2019 — 02/2021", "vi": "07/2019 — 02/2021" },
+      "location": { "en": "Ho Chi Minh City", "vi": "TP. Hồ Chí Minh" },
+      "description": {
+        "en": "Modelled ARC, RC and steel (Atlas Industries) and Scan-to-BIM from point clouds.",
+        "vi": "Dựng mô hình ARC, BTCT, thép (Atlas Industries) và Scan-to-BIM từ point cloud."
+      },
+      "tags": [ "Revit", "ReCap", "Point Cloud", "Steel" ]
     }
   ],
 
   "education": [
     {
-      "title": { "en": "Bachelor of Civil Engineering", "vi": "Kỹ sư Xây dựng Dân dụng & Công nghiệp" },
-      "organization": { "en": "Your University", "vi": "Trường Đại học của bạn" },
-      "period": "2015 — 2020",
-      "description": {
-        "en": "Focused on building structures, construction technology and digital design.",
-        "vi": "Chuyên sâu về kết cấu công trình, công nghệ thi công và thiết kế số."
-      },
-      "highlights": [
-        {
-          "en": "Thesis: automating structural drawing production with Revit and Dynamo.",
-          "vi": "Đồ án tốt nghiệp: tự động hóa triển khai bản vẽ kết cấu bằng Revit và Dynamo."
-        }
-      ]
+      "title": { "en": "B.Eng. Civil Engineering", "vi": "Kỹ sư Xây dựng" },
+      "organization": { "en": "Van Lang University", "vi": "Đại học Văn Lang" },
+      "period": ""
     },
     {
-      "title": "Autodesk Certified Professional: Revit for Architectural Design",
-      "organization": "Autodesk",
-      "url": "https://www.autodesk.com/certification",
-      "period": "2023",
-      "description": {
-        "en": "Validated advanced skills in Revit modelling, documentation and project setup.",
-        "vi": "Chứng nhận kỹ năng nâng cao về dựng mô hình, triển khai hồ sơ và thiết lập dự án trên Revit."
-      }
+      "title": { "en": "BIM Manager Certificate", "vi": "Chứng chỉ BIM Manager" },
+      "organization": "RDSIC",
+      "period": ""
+    },
+    {
+      "title": { "en": "Revit Structure Certificate", "vi": "Chứng chỉ Revit Structure" },
+      "organization": { "en": "Van Lang University", "vi": "Đại học Văn Lang" },
+      "period": ""
     }
   ],
 
   "projects": [
     {
-      "id": "hospital-coordination",
-      "title": { "en": "Hospital MEP Coordination", "vi": "Điều phối MEP bệnh viện" },
-      "category": { "en": "BIM coordination", "vi": "Điều phối BIM" },
+      "id": "pyrevit-toolkit",
+      "title": { "en": "pyNPL — pyRevit Toolkit (Python)", "vi": "pyNPL — Bộ công cụ pyRevit (Python)" },
+      "category": { "en": "Automation", "vi": "Tự động hóa" },
       "summary": {
-        "en": "Federated models and weekly clash detection for a 12-storey hospital with dense MEP services.",
-        "vi": "Hợp nhất mô hình và kiểm tra va chạm hằng tuần cho bệnh viện 12 tầng với hệ thống MEP dày đặc."
+        "en": "A personal pyRevit extension in Python: tagging checks, sheet and print tools, framing and beam-mark utilities, annotation and view display helpers.",
+        "vi": "Extension pyRevit cá nhân viết bằng Python: kiểm tra tag thiếu, công cụ sheet và in ấn, tiện ích dầm / đánh mã dầm, hỗ trợ ghi chú và hiển thị view."
       },
       "description": {
-        "en": "Coordinated architecture, structure and MEP models in a shared common data environment. Navisworks clash results were grouped by zone, assigned to each discipline and tracked as BCF issues until they were closed — long before anything reached site.",
-        "vi": "Điều phối mô hình kiến trúc, kết cấu và MEP trên môi trường dữ liệu chung (CDE). Kết quả kiểm tra va chạm từ Navisworks được nhóm theo khu vực, giao cho từng bộ môn và theo dõi dưới dạng BCF cho đến khi xử lý xong — trước khi bất kỳ hạng mục nào ra công trường."
+        "en": "Ribbon groups: Utilities (Beam / Column Missing Tag, Browser Highlight, Tab Color, Sheets, PrintSet, PrintSetBySchedule, DimGrids, Grid-Level, Overrides, Select, SetInfo, Dimension, Zoom, SetupDoc, SteelWork, TagUtils, AutoBeamMark, z_pyFam) and Model (3D, EditModel, Modelling, BeamTypeMark, BeamTypeSub, Framing, Beam_Span, MatchType, SlabMark).",
+        "vi": "Các nhóm trên ribbon: Utilities (Beam / Column Missing Tag, Browser Highlight, Tab Color, Sheets, PrintSet, PrintSetBySchedule, DimGrids, Grid-Level, Overrides, Select, SetInfo, Dimension, Zoom, SetupDoc, SteelWork, TagUtils, AutoBeamMark, z_pyFam) và Model (3D, EditModel, Modelling, BeamTypeMark, BeamTypeSub, Framing, Beam_Span, MatchType, SlabMark)."
       },
       "highlights": [
-        { "en": "3,000+ clashes resolved before construction", "vi": "Xử lý hơn 3.000 xung đột trước khi thi công" },
-        { "en": "Reusable clash rules and grouping templates", "vi": "Bộ quy tắc và template nhóm va chạm có thể tái sử dụng" },
-        { "en": "Coordination reports generated automatically every week", "vi": "Báo cáo điều phối được tạo tự động mỗi tuần" }
+        { "en": "Missing-tag checks for beams and columns, shown on sheets", "vi": "Kiểm tra dầm / cột thiếu tag và hiển thị trên sheet" },
+        { "en": "Batch printing by print set or schedule", "vi": "In hàng loạt theo print set hoặc schedule" },
+        { "en": "Beam marking and span tools: AutoBeamMark, BeamTypeMark, Beam_Span, SlabMark", "vi": "Công cụ đánh mã và nhịp dầm: AutoBeamMark, BeamTypeMark, Beam_Span, SlabMark" },
+        { "en": "Grid / level dimensioning, view checks and display helpers", "vi": "Ghi kích thước lưới / cao độ, kiểm tra view và hỗ trợ hiển thị" }
       ],
-      "tags": [ "Navisworks", "Revit", "BCF", "ACC" ],
-      "icon": "crosshair",
+      "tags": [ "Python", "pyRevit", "Revit API" ],
+      "image": "images/pyrevit-ribbon.png",
+      "icon": "code",
       "year": "2025",
       "featured": true
     },
     {
-      "id": "revit-toolkit",
-      "title": { "en": "Revit Productivity Toolkit", "vi": "Bộ công cụ năng suất cho Revit" },
+      "id": "revit-addin-suite",
+      "title": { "en": "Custom Revit Add-in Suite (C#)", "vi": "Bộ Add-in Revit tự phát triển (C#)" },
       "category": { "en": "Automation", "vi": "Tự động hóa" },
       "summary": {
-        "en": "A C# add-in suite that automates sheets, views, parameters and model health checks in Revit.",
-        "vi": "Bộ add-in C# tự động hóa sheet, view, tham số và kiểm tra sức khỏe mô hình trong Revit."
+        "en": "A full Revit ribbon of 25+ in-house C# tools covering utilities, project setup, modelling, export and an assistant.",
+        "vi": "Một ribbon Revit hoàn chỉnh gồm hơn 25 công cụ C# tự phát triển: tiện ích, thiết lập dự án, dựng mô hình, xuất dữ liệu và trợ lý."
       },
       "description": {
-        "en": "A ribbon of small, focused tools built on the Revit API. Each one replaces a repetitive manual task, from batch-creating sheets to auditing parameters against the project standard.",
-        "vi": "Một thanh ribbon gồm nhiều công cụ nhỏ, chuyên biệt, xây dựng trên Revit API. Mỗi công cụ thay thế một thao tác thủ công lặp lại, từ tạo sheet hàng loạt đến kiểm tra tham số theo tiêu chuẩn dự án."
+        "en": "Ribbon groups: Utilities (Parameter Manager, S.Reorder, S.Table, Filter++, View Manager, Oh Sheet!), Personalize (S.Browser), Project (View Util, Opening 3D View, sFam, Steel Detail, column / beam-slab / foundation locators), Model (Rhino Inside, Auto Join, Pit Model, DirectShape → Family, Survey Coordinates), S.Export (S.Export Pro) and Assistant (S.Assistant).",
+        "vi": "Các nhóm trên ribbon: Utilities (Parameter Manager, S.Reorder, S.Table, Filter++, View Manager, Oh Sheet!), Personalize (S.Browser), Project (View Util, Opening 3D View, sFam, Steel Detail, định vị cột / dầm sàn / móng), Model (Rhino Inside, Auto Join, Pit Model, DirectShape → Family, Survey Coordinates), S.Export (S.Export Pro) và Assistant (S.Assistant)."
       },
       "highlights": [
-        { "en": "Batch sheet and view creation from Excel", "vi": "Tạo sheet và view hàng loạt từ Excel" },
-        { "en": "Model health panel: warnings, links and file size at a glance", "vi": "Bảng sức khỏe mô hình: cảnh báo, liên kết và dung lượng file trong một màn hình" },
-        { "en": "Saves around 6 hours per project every week", "vi": "Tiết kiệm khoảng 6 giờ mỗi tuần cho mỗi dự án" }
+        { "en": "Utilities: Parameter Manager, S.Reorder, S.Table, Filter++, View Manager, Oh Sheet!", "vi": "Utilities: Parameter Manager, S.Reorder, S.Table, Filter++, View Manager, Oh Sheet!" },
+        { "en": "Project: View Util, Opening 3D View, sFam, Steel Detail, element locators", "vi": "Project: View Util, Opening 3D View, sFam, Steel Detail, công cụ định vị cấu kiện" },
+        { "en": "Model: Rhino Inside, Auto Join, Pit Model, DirectShape → Family, Survey Coordinates", "vi": "Model: Rhino Inside, Auto Join, Pit Model, DirectShape → Family, Survey Coordinates" },
+        { "en": "S.Export Pro and S.Assistant for export and in-app help", "vi": "S.Export Pro và S.Assistant hỗ trợ xuất dữ liệu và trợ giúp ngay trong Revit" }
       ],
-      "tags": [ "C#", "Revit API", "WPF", "Excel" ],
+      "tags": [ "C#", "Revit API", "WPF", "Rhino Inside" ],
+      "image": "images/addin-ribbon.png",
       "icon": "sliders",
       "year": "2025",
-      "repoUrl": "https://github.com/NgoPhiLong",
       "featured": true
     },
     {
-      "id": "dynamo-library",
-      "title": { "en": "Dynamo Script Library", "vi": "Thư viện script Dynamo" },
-      "category": { "en": "Automation", "vi": "Tự động hóa" },
+      "id": "steel-rc-coordination",
+      "title": { "en": "Steel & RC Multi-Discipline Coordination", "vi": "Điều phối đa bộ môn Kết cấu thép & BTCT" },
+      "category": { "en": "BIM coordination", "vi": "Điều phối BIM" },
       "summary": {
-        "en": "Reusable Dynamo graphs for room data, numbering, quantities and drawing production.",
-        "vi": "Các graph Dynamo tái sử dụng cho dữ liệu phòng, đánh số, bóc khối lượng và triển khai bản vẽ."
+        "en": "ARC–STR–MEP coordination of a large-span steel and reinforced-concrete structure at ARUP.",
+        "vi": "Điều phối ARC–STR–MEP cho công trình kết cấu thép khẩu độ lớn và BTCT tại ARUP."
+      },
+      "description": {
+        "en": "Federated-model coordination where steel and RC structures intersect with MEP. Focus on resolving steel connection nodes against MEP routes.",
+        "vi": "Điều phối mô hình tổng hợp nơi kết cấu thép và BTCT giao cắt với MEP, tập trung xử lý nút liên kết thép và tuyến ống MEP."
       },
       "highlights": [
-        { "en": "Packaged for Dynamo Player so anyone on the team can run them", "vi": "Đóng gói cho Dynamo Player để mọi người trong nhóm đều có thể chạy" },
-        { "en": "Custom Python nodes for complex geometry and data", "vi": "Node Python tùy biến xử lý hình học và dữ liệu phức tạp" }
+        { "en": "Role: BIM Coordinator (ARC – STR – MEP)", "vi": "Vai trò: BIM Coordinator (ARC – STR – MEP)" },
+        { "en": "Large-span steel and reinforced-concrete systems", "vi": "Hệ kết cấu thép khẩu độ lớn và BTCT" },
+        { "en": "Steel connection vs. MEP routing clashes resolved", "vi": "Xử lý giao cắt nút liên kết thép và tuyến ống MEP" }
       ],
-      "tags": [ "Dynamo", "Python", "Revit" ],
-      "icon": "git-branch",
-      "year": "2024",
-      "repoUrl": "https://github.com/NgoPhiLong"
+      "tags": [ "Revit", "Navisworks", "Steel", "RC" ],
+      "icon": "layers",
+      "year": "2025",
+      "featured": true
     },
     {
-      "id": "model-checker",
-      "title": { "en": "Model QA Checker", "vi": "Công cụ kiểm tra mô hình" },
-      "category": { "en": "Automation", "vi": "Tự động hóa" },
+      "id": "precast-pt",
+      "title": { "en": "Precast & Post-Tensioning", "vi": "Precast & Cáp dự ứng lực" },
+      "category": { "en": "Structural BIM", "vi": "BIM kết cấu" },
       "summary": {
-        "en": "Rule-based checks that flag naming, parameter and LOD issues before every model is issued.",
-        "vi": "Kiểm tra theo bộ quy tắc, phát hiện lỗi đặt tên, tham số và mức độ phát triển (LOD) trước mỗi lần phát hành mô hình."
+        "en": "Precast beams, columns, walls and stairs coordinated with rebar and PT cables at Rincovitch.",
+        "vi": "Điều phối dầm, cột, vách, cầu thang precast cùng cốt thép và cáp PT tại Rincovitch."
+      },
+      "description": {
+        "en": "Coordinated precast elements and connections, checked rebar against PT duct clashes, and issued fabrication drawings with controlled steel and cable quantities.",
+        "vi": "Điều phối cấu kiện và liên kết precast, kiểm tra xung đột cốt thép với ống gen cáp PT, xuất bản vẽ chế tạo và kiểm soát khối lượng cáp/thép."
       },
       "highlights": [
-        { "en": "Rules configured per project from the BIM Execution Plan", "vi": "Bộ quy tắc được cấu hình theo từng dự án dựa trên BEP" },
-        { "en": "One-click HTML report for the design team", "vi": "Xuất báo cáo HTML chỉ với một cú nhấp cho đội thiết kế" }
+        { "en": "Precast elements: beams, columns, walls, stairs & connections", "vi": "Cấu kiện precast: dầm, cột, vách, cầu thang & liên kết" },
+        { "en": "Rebar vs. PT duct clash checking", "vi": "Kiểm tra xung đột cốt thép với ống gen cáp PT" },
+        { "en": "Shop drawings and BOQ control", "vi": "Xuất bản vẽ chế tạo và kiểm soát BOQ" },
+        { "en": "140+ connections: Zero Hard Clashes", "vi": "140+ nút liên kết: Zero Hard Clashes" }
       ],
-      "tags": [ "pyRevit", "Python", "ISO 19650" ],
-      "icon": "shield",
-      "year": "2024"
+      "tags": [ "Precast", "Rebar", "Post-tensioning", "Revit" ],
+      "icon": "grid",
+      "year": "2025",
+      "featured": true
     },
     {
-      "id": "bim-dashboard",
-      "title": { "en": "BIM Data Dashboard", "vi": "Dashboard dữ liệu BIM" },
-      "category": { "en": "Data", "vi": "Dữ liệu" },
+      "id": "isg-palladian",
+      "title": { "en": "ISG Palladian – PT & Reinforcement Detailing", "vi": "ISG Palladian – Cáp DƯL & Chi tiết cốt thép" },
+      "category": { "en": "PT & REO", "vi": "PT & REO" },
       "summary": {
-        "en": "Model data published to Power BI to track progress, quantities and open issues across projects.",
-        "vi": "Dữ liệu mô hình được đưa lên Power BI để theo dõi tiến độ, khối lượng và các vấn đề tồn đọng trên nhiều dự án."
+        "en": "Ground floor Part 1: bottom and top reinforcement plus a 220-tendon post-tensioning layout over a curved slab.",
+        "vi": "Sàn tầng trệt Phần 1: cốt thép lớp dưới, lớp trên và sơ đồ 220 tao cáp dự ứng lực trên sàn cong."
+      },
+      "description": {
+        "en": "Detailed the ground-floor transfer slab of the ISG Palladian towers: bottom and top reinforcement (N12–N36 bars at 200/250 mm, Z-bars, fold anchorage and trench-drain details) and the post-tensioning plan with tendon numbering, strand counts, flat/drape heights and grid-based tendon groups.",
+        "vi": "Triển khai chi tiết sàn tầng trệt của các tòa tháp ISG Palladian: cốt thép lớp dưới và lớp trên (thép N12–N36 bước 200/250 mm, Z-bar, neo gập và chi tiết rãnh thoát nước) cùng bản vẽ cáp dự ứng lực với đánh số tao cáp, số sợi, cao độ phẳng/võng và nhóm cáp theo trục."
       },
       "highlights": [
-        { "en": "Nightly automated export from Revit models", "vi": "Tự động xuất dữ liệu từ mô hình Revit mỗi đêm" },
-        { "en": "One shared view for managers, coordinators and clients", "vi": "Một góc nhìn chung cho quản lý, điều phối viên và chủ đầu tư" }
+        { "en": "Bottom & top reinforcement plans (N12 / N16 / N24 / N32 / N36)", "vi": "Bản vẽ cốt thép lớp dưới & lớp trên (N12 / N16 / N24 / N32 / N36)" },
+        { "en": "Post-tensioning plan: 220 numbered tendons of 3–5 strands", "vi": "Bản vẽ cáp DƯL: 220 tao cáp đánh số, mỗi tao 3–5 sợi" },
+        { "en": "Fold anchorage, Z-bars, construction joints and trench-drain details", "vi": "Chi tiết neo gập, Z-bar, mạch ngừng và rãnh thoát nước" },
+        { "en": "Coordinated with the 3D structural model", "vi": "Phối hợp cùng mô hình kết cấu 3D" }
       ],
-      "tags": [ "Power BI", "Revit API", "SQL", "Excel" ],
-      "icon": "pie-chart",
-      "year": "2023"
+      "tags": [ "Post-tensioning", "Reinforcement", "Detailing", "3D model" ],
+      "image": "images/isg-3d.jpg",
+      "gallery": [
+        { "image": "images/isg-bottom-reo.jpg", "caption": { "en": "Bottom reinforcement plan", "vi": "Cốt thép lớp dưới" } },
+        { "image": "images/isg-top-reo.jpg", "caption": { "en": "Top reinforcement plan", "vi": "Cốt thép lớp trên" } },
+        { "image": "images/isg-pt-plan.jpg", "caption": { "en": "Post-tensioning plan", "vi": "Bản vẽ cáp dự ứng lực" } }
+      ],
+      "pdfUrl": "files/ISG-Palladian-PT-REO.pdf",
+      "icon": "grid",
+      "year": "2025",
+      "featured": true
+    },
+    {
+      "id": "clash-resolution",
+      "title": { "en": "Clash Resolution: Before & After", "vi": "Giải quyết xung đột kỹ thuật" },
+      "category": { "en": "BIM coordination", "vi": "Điều phối BIM" },
+      "summary": {
+        "en": "MEP and fire-fighting pipes hitting PT anchor zones and transfer beams — re-routed through sleeves outside stressed areas.",
+        "vi": "Ống MEP & PCCC đâm vùng neo cáp PT / dầm chuyển — được điều phối lại bằng lỗ mở sleeve ngoài vùng ứng suất."
+      },
+      "description": {
+        "en": "Detected clashes in Navisworks, then placed sleeve openings outside stressed zones and lowered pipe elevations. Disciplines updated their models to close the issues.",
+        "vi": "Phát hiện va chạm trong Navisworks, bố trí lỗ mở sleeve ngoài vùng ứng suất và hạ cốt ống; các bộ môn cập nhật mô hình để đóng xung đột."
+      },
+      "highlights": [
+        { "en": "STR / ARC vs. MEP / PCCC: 280+ clashes, 99% closed before construction", "vi": "STR / ARC vs. MEP / PCCC: 280+ xung đột, đóng 99% trước thi công" },
+        { "en": "Precast vs. Rebar & PT: 140+ connections, zero hard clashes", "vi": "Precast vs. Rebar & PT: 140+ nút, zero hard clashes" },
+        { "en": "Led Navisworks meetings and finalised openings", "vi": "Chủ trì họp Navisworks và chốt lỗ mở" }
+      ],
+      "tags": [ "Navisworks", "Clash detection", "PT", "MEP" ],
+      "icon": "crosshair",
+      "year": "2025"
+    },
+    {
+      "id": "scan-to-bim",
+      "title": { "en": "Scan-to-BIM & Clash Matrix", "vi": "Scan-to-BIM & Ma trận xung đột" },
+      "category": { "en": "Scan-to-BIM", "vi": "Scan-to-BIM" },
+      "summary": {
+        "en": "Point-cloud modelling of existing conditions for Atlas Industries at iBIM.",
+        "vi": "Dựng mô hình hiện trạng từ point cloud cho Atlas Industries tại iBIM."
+      },
+      "highlights": [
+        { "en": "Point cloud vs. new steel: ±15 mm deviation", "vi": "Point Cloud vs. thép mới: sai lệch ±15mm" },
+        { "en": "Rebuilt existing conditions and adjusted connection plates — 100% match", "vi": "Dựng lại hiện trạng, chỉnh bản mã liên kết — khớp 100%" }
+      ],
+      "tags": [ "Point Cloud", "ReCap", "Revit", "Steel" ],
+      "icon": "compass",
+      "year": "2020"
+    },
+    {
+      "id": "addin-precast",
+      "title": { "en": "Add-in: Precast & Shop Automation", "vi": "Add-in: Tự động hóa Precast & Shop" },
+      "category": { "en": "Automation", "vi": "Tự động hóa" },
+      "summary": {
+        "en": "A Revit ribbon add-in with a WPF interface that automatically models precast elements, creates shop drawings and numbers parts.",
+        "vi": "Add-in Revit với giao diện WPF tự động dựng cấu kiện lắp ghép, tạo bản vẽ shop và đánh số cấu kiện."
+      },
+      "highlights": [
+        { "en": "Tech stack: C#, Revit API, WPF (MVVM/OOP)", "vi": "Công nghệ: C#, Revit API, WPF (MVVM/OOP)" },
+        { "en": "75% fewer manual operations", "vi": "Giảm 75% thao tác thủ công" },
+        { "en": "Eliminates part-labelling errors", "vi": "Loại bỏ sai sót đánh nhãn" }
+      ],
+      "tags": [ "C#", "Revit API", "WPF" ],
+      "icon": "sliders",
+      "year": "2025",
+      "featured": true
+    },
+    {
+      "id": "addin-boq",
+      "title": { "en": "Add-in: Data & BOQ Management", "vi": "Add-in: Quản lý thông tin & BOQ" },
+      "category": { "en": "Automation", "vi": "Tự động hóa" },
+      "summary": {
+        "en": "C# / Python tools to sync parameters, extract quantities to Excel and gate model quality before publishing.",
+        "vi": "Công cụ C# / Python đồng bộ tham số, xuất khối lượng ra Excel và kiểm soát chất lượng trước khi xuất bản."
+      },
+      "highlights": [
+        { "en": "Bulk parameter assignment and checks per BEP", "vi": "Gán và kiểm tra tham biến hàng loạt theo chuẩn BEP" },
+        { "en": "Quantity take-off for rebar, PT cables and steel", "vi": "Trích xuất khối lượng rebar, cáp PT, kết cấu thép" },
+        { "en": "Instant warnings for elements missing data", "vi": "Cảnh báo tức thì cấu kiện thiếu dữ liệu" }
+      ],
+      "tags": [ "C#", "Python", "Excel", "BOQ" ],
+      "icon": "database",
+      "year": "2025"
     },
     {
       "id": "portfolio",
@@ -285,14 +363,9 @@
         "en": "This website — a bilingual, data-driven portfolio built with Blazor WebAssembly and hosted on GitHub Pages.",
         "vi": "Chính trang web này — portfolio song ngữ, quản lý nội dung bằng JSON, xây dựng bằng Blazor WebAssembly và chạy trên GitHub Pages."
       },
-      "description": {
-        "en": "A fast single-page portfolio with dark and light themes, English and Vietnamese content, an animated blueprint hero and an automated deployment pipeline. All content lives in one JSON file, so it can be updated without touching any code.",
-        "vi": "Portfolio dạng single-page với giao diện sáng/tối, nội dung tiếng Anh và tiếng Việt, phần mở đầu với bản vẽ blueprint động và quy trình triển khai tự động. Toàn bộ nội dung nằm trong một file JSON nên có thể cập nhật mà không cần sửa code."
-      },
       "highlights": [
         { "en": "Instant English / Vietnamese switching", "vi": "Chuyển đổi tiếng Anh / tiếng Việt tức thì" },
-        { "en": "Automatic deployment with GitHub Actions", "vi": "Tự động triển khai bằng GitHub Actions" },
-        { "en": "Responsive, accessible and respects reduced-motion settings", "vi": "Responsive, thân thiện với trợ năng và tôn trọng thiết lập giảm chuyển động" }
+        { "en": "Automatic deployment with GitHub Actions", "vi": "Tự động triển khai bằng GitHub Actions" }
       ],
       "tags": [ "Blazor WebAssembly", "C#", "CSS", "GitHub Actions" ],
       "icon": "layout",
