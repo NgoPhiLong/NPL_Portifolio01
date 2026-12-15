@@ -413,29 +413,8 @@
       "year": "2026"
     },
     {
-      "id": "clash-resolution",
-      "title": { "en": "Clash Resolution: Before & After", "vi": "Giải quyết xung đột kỹ thuật" },
-      "category": { "en": "BIM coordination", "vi": "Điều phối BIM" },
-      "summary": {
-        "en": "MEP and fire-fighting pipes hitting PT anchor zones and transfer beams — re-routed through sleeves outside stressed areas.",
-        "vi": "Ống MEP & PCCC đâm vùng neo cáp PT / dầm chuyển — được điều phối lại bằng lỗ mở sleeve ngoài vùng ứng suất."
-      },
-      "description": {
-        "en": "Detected clashes in Navisworks, then placed sleeve openings outside stressed zones and lowered pipe elevations. Disciplines updated their models to close the issues.",
-        "vi": "Phát hiện va chạm trong Navisworks, bố trí lỗ mở sleeve ngoài vùng ứng suất và hạ cốt ống; các bộ môn cập nhật mô hình để đóng xung đột."
-      },
-      "highlights": [
-        { "en": "STR / ARC vs. MEP / PCCC: 280+ clashes, 99% closed before construction", "vi": "STR / ARC vs. MEP / PCCC: 280+ xung đột, đóng 99% trước thi công" },
-        { "en": "Precast vs. Rebar & PT: 140+ connections, zero hard clashes", "vi": "Precast vs. Rebar & PT: 140+ nút, zero hard clashes" },
-        { "en": "Led Navisworks meetings and finalised openings", "vi": "Chủ trì họp Navisworks và chốt lỗ mở" }
-      ],
-      "tags": [ "Navisworks", "Clash detection", "PT", "MEP" ],
-      "icon": "crosshair",
-      "year": "2025"
-    },
-    {
       "id": "scan-to-bim",
-      "title": { "en": "Scan-to-BIM & Clash Matrix", "vi": "Scan-to-BIM & Ma trận xung đột" },
+      "title": { "en": "Point Cloud Modelling", "vi": "Model theo Point Cloud" },
       "category": { "en": "Scan-to-BIM", "vi": "Scan-to-BIM" },
       "summary": {
         "en": "Point-cloud modelling of existing conditions for Atlas Industries at iBIM.",
