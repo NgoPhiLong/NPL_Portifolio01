@@ -285,6 +285,35 @@
       "featured": true
     },
     {
+      "id": "pc07b-rebar-3d",
+      "title": { "en": "3D Rebar Model & Shop Drawing – Foundation PC07B", "vi": "Mô hình thép 3D & Shopdrawing – Móng PC07B" },
+      "category": { "en": "PT & REO", "vi": "PT & REO" },
+      "summary": {
+        "en": "Full 3D rebar model of a pile cap with grade-beam cages in Revit, with an automatic bar schedule: 2,617 kg per element.",
+        "vi": "Mô hình thép 3D đầy đủ cho đài móng và dầm giằng trong Revit, kèm bảng thống kê thép tự động: 2.617 kg/cấu kiện."
+      },
+      "description": {
+        "en": "Modelled every bar of foundation PC07B in 3D — column cage, four crossing grade-beam cages, top and bottom mats — and produced the shop-drawing rebar schedule directly from Revit (bar marks, shape, diameter, quantity, length and weight per element and per zone).",
+        "vi": "Dựng 3D toàn bộ cốt thép móng PC07B — lồng thép cột, bốn lồng dầm giằng giao nhau, lớp thép trên và dưới — và xuất bảng thống kê thép shopdrawing trực tiếp từ Revit (số hiệu, hình dạng, đường kính, số lượng, chiều dài và khối lượng theo cấu kiện và theo zone)."
+      },
+      "highlights": [
+        { "en": "49 bar marks, Ø10 – Ø25, 282 bars per element", "vi": "49 số hiệu thanh, Ø10 – Ø25, 282 thanh/cấu kiện" },
+        { "en": "1,025.8 m and 2,617.2 kg per element", "vi": "1.025,8 m và 2.617,2 kg/cấu kiện" },
+        { "en": "Zone of 2 elements: 2,051.5 m and 5,234.4 kg", "vi": "Zone 2 cấu kiện: 2.051,5 m và 5.234,4 kg" },
+        { "en": "A3 schedule sheet generated from the Revit model", "vi": "Bảng thống kê A3 xuất trực tiếp từ mô hình Revit" }
+      ],
+      "tags": [ "Revit", "3D rebar", "Shop drawing", "Rebar schedule" ],
+      "image": "images/rebar-3d-1.png",
+      "gallery": [
+        { "image": "images/rebar-3d-1.png", "caption": { "en": "3D rebar model – full reinforcement", "vi": "Mô hình thép 3D – toàn bộ cốt thép" } },
+        { "image": "images/rebar-3d-2.png", "caption": { "en": "3D rebar model – bottom mat and beam cages", "vi": "Mô hình thép 3D – lớp dưới và lồng dầm" } }
+      ],
+      "pdfUrl": "files/Rebar-Schedule-PC07B.pdf",
+      "icon": "grid",
+      "year": "2026",
+      "featured": true
+    },
+    {
       "id": "clash-resolution",
       "title": { "en": "Clash Resolution: Before & After", "vi": "Giải quyết xung đột kỹ thuật" },
       "category": { "en": "BIM coordination", "vi": "Điều phối BIM" },
@@ -332,9 +361,14 @@
       "highlights": [
         { "en": "AutoClash: builds clash tests and runs in batch mode without UI", "vi": "AutoClash: tạo clash test và chạy hàng loạt (batch) không cần giao diện" },
         { "en": "Re-runs update existing tests and keep status, comments and grouping", "vi": "Chạy lại sẽ cập nhật test hiện có, giữ nguyên trạng thái, ghi chú và nhóm" },
-        { "en": "FloorOpeningViewpoints: saved viewpoints for floor openings", "vi": "FloorOpeningViewpoints: tạo saved viewpoint cho các lỗ mở sàn" }
+        { "en": "FloorOpeningViewpoints: detects floor openings and saves a sectioned viewpoint for each one", "vi": "FloorOpeningViewpoints: phát hiện lỗ mở sàn và lưu viewpoint có section box cho từng lỗ" }
       ],
       "tags": [ "C#", "Navisworks API", "Clash detection" ],
+      "image": "images/navis-opening-1.jpg",
+      "gallery": [
+        { "image": "images/navis-opening-2.jpg", "caption": { "en": "Floor opening viewpoint with section box", "vi": "Viewpoint lỗ mở sàn với section box" } },
+        { "image": "images/navis-opening-3.jpg", "caption": { "en": "Another opening, auto-sectioned", "vi": "Một lỗ mở khác, tự động cắt section" } }
+      ],
       "icon": "crosshair",
       "year": "2025",
       "featured": true
