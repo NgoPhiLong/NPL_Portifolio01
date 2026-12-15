@@ -1,17 +1,9 @@
 @inherits SiteComponentBase
 
-<section id="home" class="hero @(ShowPhoto ? "has-photo" : "is-blueprint")" data-nav-section>
+<section id="home" class="hero is-blueprint" data-nav-section>
     <div class="hero-bg" aria-hidden="true">
-        @if (ShowPhoto)
-        {
-            <img class="hero-photo" src="@Profile.HeroImage" alt="" fetchpriority="high" @onerror="() => photoFailed = true" />
-            <span class="hero-scrim"></span>
-        }
-        else
-        {
-            <span class="hero-glow"></span>
-            <span class="hero-grid"></span>
-        }
+        <span class="hero-glow"></span>
+        <span class="hero-grid"></span>
     </div>
 
     <div class="container hero-inner">
@@ -63,7 +55,13 @@
             </div>
         </div>
 
-        @if (!ShowPhoto)
+        @if (ShowPhoto)
+        {
+            <div class="hero-avatar reveal" style="--delay: 200ms">
+                <img src="@Profile.HeroImage" alt="@Profile.Name" fetchpriority="high" @onerror="() => photoFailed = true" />
+            </div>
+        }
+        else
         {
             <BlueprintArt Tags="@Profile.HeroBadges" />
         }

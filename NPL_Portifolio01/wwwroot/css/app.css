@@ -735,6 +735,22 @@ main:focus {
     mask-image: radial-gradient(ellipse 85% 78% at 62% 42%, #000 30%, transparent 80%);
 }
 
+.hero-avatar {
+    display: grid;
+    place-items: center;
+    align-self: center;
+}
+
+.hero-avatar img {
+    width: clamp(200px, 28vw, 340px);
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: center 20%;
+    border-radius: 50%;
+    border: 3px solid var(--border-strong);
+    box-shadow: 0 0 0 10px rgb(var(--accent-rgb) / .1), 0 30px 70px -25px rgb(0 0 0 / .6);
+}
+
 .hero-photo {
     position: absolute;
     inset: 0;
